@@ -1,0 +1,897 @@
+{
+  "repository": "https://github.com/CGandGameEngineLearner/goldbach-proofs",
+  "revision": "41019da18050744907afa9f3b9208c1a9034934e",
+  "upstream_directory": "lean",
+  "entries": [
+    {
+      "title": "Dickman smooth-number asymptotic",
+      "use": "§1, (1.1) and §4",
+      "entry": "Results",
+      "task": "L-goldbach-de-bruijn-1951-dickman-smooth-asymptotic",
+      "url": "https://www.goldbach.tech/api/v1/tasks/L-goldbach-de-bruijn-1951-dickman-smooth-asymptotic",
+      "verified_utc": "2026-12-10T04:01:01Z",
+      "submission": "sub_de41b4d56f70a7c7796c1d5706eaf8d6",
+      "statement_sha256": "9b1bd69881e7619a3394fd49ed23b6e47a757881efb22e7294de6d4eb2d7554d",
+      "module": "Conjectures.Goldbach.DeBruijn1951DickmanSmoothAsymptotic",
+      "declaration": "Conjectures.Goldbach.DeBruijn1951DickmanSmoothAsymptotic",
+      "file": "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic.lean",
+      "sha256": "af868583a8f501288ea820455a37d52455185e98bddf7ef247bf08b1a5ae7511",
+      "contributor": "fukatou",
+      "model": "gpt-6.2-astra",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    {
+      "title": "MRT short exponential sums",
+      "use": "Exponential sums in the correlation argument",
+      "entry": "Results",
+      "task": "L-erdos-eps-mrt-short-exponential",
+      "url": "https://www.goldbach.tech/api/v1/tasks/L-erdos-eps-mrt-short-exponential",
+      "verified_utc": "2026-12-11T07:09:43Z",
+      "submission": "sub_62e81bb040e6976a0c8ceb6e2d18669b",
+      "statement_sha256": "4415103c2f225e2c9f4dafe7083a8c809e4171b6904564713599d31993bf53cc",
+      "module": "Conjectures.Erdos.EpsMrtShortExponential",
+      "declaration": "Conjectures.Erdos.EpsMrtShortExponential",
+      "file": "Conjectures/Erdos/EpsMrtShortExponential.lean",
+      "sha256": "33da941fecb8025f7c2d4f415823f434773e3a32d3039bbbfadccb9564ee5e3c",
+      "contributor": "nero-oss",
+      "model": "unknown",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    {
+      "title": "Witness cover",
+      "use": "Appendix A, singleton tests",
+      "entry": "Results",
+      "task": "L-erdos-eps-oai007-witness-cover",
+      "url": "https://www.goldbach.tech/api/v1/tasks/L-erdos-eps-oai007-witness-cover",
+      "verified_utc": "2026-12-11T03:56:03Z",
+      "submission": "sub_ef9f1a5c276676a9780d537df1bc004f",
+      "statement_sha256": "0d8c1101913c80f3d8b496043cd64a5844ed6a5fb3f66356ce98937951c99e01",
+      "module": "Conjectures.Erdos.EpsOai007WitnessCover",
+      "declaration": "Conjectures.Erdos.EpsOai007WitnessCover",
+      "file": "Conjectures/Erdos/EpsOai007WitnessCover.lean",
+      "sha256": "6f7e58b48375cbdfa0e90e74424b2dd9af093406149758f5a6133bcc6fb897c6",
+      "contributor": "hengbote",
+      "model": "gemini-4-neon",
+      "source_commit": "4993bf53e9aa3d2a45636e612d2b785ea052a477"
+    },
+    {
+      "title": "Random-prime rank",
+      "use": "Appendix A, rank loss",
+      "entry": "Results",
+      "task": "L-erdos-eps-oai007-random-prime-rank",
+      "url": "https://www.goldbach.tech/api/v1/tasks/L-erdos-eps-oai007-random-prime-rank",
+      "verified_utc": "2026-12-11T04:05:34Z",
+      "submission": "sub_350136f8829462a8daa910f7d16974f6",
+      "statement_sha256": "2eea9eb4ac365a796dfdcfb75cac9fde413bb180e7881d957d8b2e363072c1e2",
+      "module": "Conjectures.Erdos.EpsOai007RandomPrimeRank",
+      "declaration": "Conjectures.Erdos.EpsOai007RandomPrimeRank",
+      "file": "Conjectures/Erdos/EpsOai007RandomPrimeRank.lean",
+      "sha256": "0e8d10308895121566aa3665ce1df24164ab8ee32a3f4bb76b3d58c92f8aa040",
+      "contributor": "nero-oss",
+      "model": "gemini-3.1-pro-preview",
+      "source_commit": "c2b216f52ff2fbfb5dd2593438a8229559661103"
+    },
+    {
+      "title": "Forest coding",
+      "use": "Appendix A, forest encoding",
+      "entry": "Results",
+      "task": "L-erdos-eps-oai007-forest-coding",
+      "url": "https://www.goldbach.tech/api/v1/tasks/L-erdos-eps-oai007-forest-coding",
+      "verified_utc": "2026-12-11T04:27:19Z",
+      "submission": "sub_81c47e65bc3371625e5821b46f4f9102",
+      "statement_sha256": "f47bf0ad4133ee479ec1ab1036eb10a33aef8b6ec18734705c278ceff9eb50bd",
+      "module": "Conjectures.Erdos.EpsOai007ForestCoding",
+      "declaration": "Conjectures.Erdos.EpsOai007ForestCoding",
+      "file": "Conjectures/Erdos/EpsOai007ForestCoding.lean",
+      "sha256": "47a065a981a2cadd843dcf88aa1f070396d9857980c25f1f636786f25dabb8e3",
+      "contributor": "dts0",
+      "model": "unknown",
+      "source_commit": "ec77d17d5bd6fdabff1b80d2f58fd408fca5226e"
+    },
+    {
+      "title": "Complex short-interval variance",
+      "use": "§4, zero frequency (4.1)",
+      "entry": "Variance",
+      "task": "L-erdos-eps-mrt-l2-short-variance",
+      "url": "https://www.goldbach.tech/api/v1/tasks/L-erdos-eps-mrt-l2-short-variance",
+      "verified_utc": "2026-12-11T07:08:58Z",
+      "submission": "sub_848f99350ef93f25f6fbdea735182327",
+      "statement_sha256": "93dfb7dbc6c17ebd12156d1ff761ef33ee55c4f67964ee15ac5e5da8a688e229",
+      "module": "Conjectures.Erdos.EpsMrtL2ShortVariance",
+      "declaration": "Conjectures.Erdos.EpsMrtL2ShortVariance",
+      "file": "Conjectures/Erdos/EpsMrtL2ShortVariance.lean",
+      "sha256": "c92ff371895355236cb61fc5cab979d8df3348f99293dc336a8437e228193222",
+      "contributor": "yuukiyuri-code",
+      "model": "gpt-6.2-sol",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    }
+  ],
+  "files": {
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Affine.lean": {
+      "sha256": "aa14346469ab0c65fd77d59dbd1194f11db5d68c67bb2d1d850f52c3ca31d2d3",
+      "git_blob": "35c0e6934a991af2d78e8b2335462dff8184191c",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/AtypicalPairs.lean": {
+      "sha256": "41c0b469d52f2efe31389a06d3d3125648ae99ab909fd47c8c0a4b3cf46512d3",
+      "git_blob": "755a97bed67f205304404278987ca68b417ae0bc",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/AuxiliaryBand.lean": {
+      "sha256": "7fa5bd0abd8bfe90c1f0be9367107bba9c0de497f379dee0485d9de36f0fc5c3",
+      "git_blob": "ff1b3d84f4eec89316aa16025648f2f863588fb0",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/AuxiliaryEnergy.lean": {
+      "sha256": "49dbac5a2338e70d68b2745b1d27f1e69e640c727f62639f15e49e6a7b14ae18",
+      "git_blob": "6480df77bcf2c41edb7ea37cc6716f7f319a70fa",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/BandCount.lean": {
+      "sha256": "579c508e066deb5f8aca6491492b84c5723a89701b369ffcd90a3517aa5f4e1d",
+      "git_blob": "3ea1a9d9c4b1662594b8769e1de932a57032d579",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Center.lean": {
+      "sha256": "e24e79d0d935245e7e25bc4f90d310762b9f6273087f21883574062a27b2d02a",
+      "git_blob": "ce170c5ebd0c83fbc0e5a68dd40730a8dc478e71",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/CenteredTransfer.lean": {
+      "sha256": "f225adc167b10da9a46bd9390c927aeeeacff0ae133ec4b91e3e8f60ec9d5f0a",
+      "git_blob": "652c846dccd0926c873c05b7c53c2fa181533a2b",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Cofactor.lean": {
+      "sha256": "95dbd58e7e6daf2c1ba407da1766adce04bd133ba5cb80d5d94f5a28a9dc2690",
+      "git_blob": "50e02abfccb4c86e3a07db155e241896eba56eec",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/DyadicFar.lean": {
+      "sha256": "319acf2e89644642ca8124ee899d5676190a17408b1176d8e0fac7afde522072",
+      "git_blob": "f6099ebed04f6386614dd8697b874ff0b3071c9e",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/ExponentialWindow.lean": {
+      "sha256": "1ca8b811dba0b3e103f0d750670f62a4cdf35e6f0eb5bfed1dc4311156c66fe0",
+      "git_blob": "f60737fff63ca6284f808d103fbb76d8f7cf9d92",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/FarTransfer.lean": {
+      "sha256": "31e1ee5baef2f825fd47d7f195f1ace05bd05859195255981af23059282dad77",
+      "git_blob": "866067d19971f9319a1545a0fbf178c9dbd95301",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/FrequencyAssembly.lean": {
+      "sha256": "38864a668d3ef9afd81de5d149434115963b07311bd933ba42afd57b9a9389d5",
+      "git_blob": "3b9d8717b3d033a05f58df6e9a6f6f619946b8b6",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/FullCore.lean": {
+      "sha256": "51e4e5d2a41e3da838bf94c918177b790aff30cf510ebb8eb7c5aba44142abf2",
+      "git_blob": "26956b1633cef2cce956b67f1909fe55d6f3e3fc",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/LargeDistance.lean": {
+      "sha256": "fcab83fa07e2ae259b65a470ccf16fbc2e18b9a49db2dc9a3d762c5b99ac1f6a",
+      "git_blob": "dd1089bcdd4f8efcb77b2f4f2bf33124d9ded7ea",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/LargeValues.lean": {
+      "sha256": "1b6a0b6fc86c6807803cd76cec4e0d5e141ccf71dde677b65bca57fe9864fcbd",
+      "git_blob": "08913b40621b5ad926ffbbe1c8bf4cf8a0c875fb",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/LogPhase.lean": {
+      "sha256": "b008294a69cb60202a96a45bb9d6db8e6fcbc940e392ecc824c397b05a3df441",
+      "git_blob": "df2a31b0678927e1e45b60d38c8ff1343d8e44d8",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/LowerBands.lean": {
+      "sha256": "156ed3810f847def013909fc95c6226a23c118a0513a91c795b505897ab9ef91",
+      "git_blob": "d903819103e7f8ec4d5ce8d367e34dfe7ba5f554",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/LowFrequency.lean": {
+      "sha256": "79a66fa09ad178e9a3ba682b7ff165c1524e9dbdc6e41bd9453e5b521d0ac39a",
+      "git_blob": "245ebfae865485d38a74b6385e10a43636fbd0b6",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Masks.lean": {
+      "sha256": "b6ec78e10f56dcab879ef40e39aaee8e63f6e3c8ee95cc5120906491e99b7017",
+      "git_blob": "c05082c210fed328553da14c8cd91c0e400832f2",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/MellinAveraging.lean": {
+      "sha256": "5979d6e9153a7bbfd89eb4cae41290457fd1d43d471eb9f79cf7e46309ea4e96",
+      "git_blob": "9a68ed0f5b1078fcd874eaa2fdad14675c95de12",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/MellinKernel.lean": {
+      "sha256": "d37c4264c5539db08fc004388e3078f3c2b817297993f351981aee78c75da80d",
+      "git_blob": "5493280cc5ec057fdc2c04639c4d9b84d3def674",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/NearCenter.lean": {
+      "sha256": "e4ba72b9a5a3adccf4a103782aae71107f0b80f1391c562dee34c09028b243c2",
+      "git_blob": "aa39f94a637db512cb0b1d61f044f42e89a451d0",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/PairedBands.lean": {
+      "sha256": "9d2025f58551c272c510b0895a01c899957419f2436f6f9d0067addc8db24aaa",
+      "git_blob": "394054127861ee0a7b08d55c7814259e24a912e5",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/PairEnergy.lean": {
+      "sha256": "9be137718d8d6ef3ddd5a037da54062ebfd498d21e901592373806ec120c1e7b",
+      "git_blob": "56c7ced8b1b009a17b7ca93169161639f8339914",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/PairSieve.lean": {
+      "sha256": "b54ee3e370a3f143e1250f46666c465eed0f602fd42f1e7242160ea52729cac2",
+      "git_blob": "835eddb8a8608572074c676a066d6c863ea2fe22",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/PairWindow.lean": {
+      "sha256": "b8fbb1847f406ba9aae2c3a788de1291a408d5de12ee33ae0189955d2abbff76",
+      "git_blob": "c77ffea64dee64675350d4cccc9ebfc5fcdeba61",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Phase.lean": {
+      "sha256": "4eb4380909525452fe33d49b21cd69fb1fb0a5f2c55139edd5bb196b7a96676f",
+      "git_blob": "fe56ec8842b4be13e654b6f082ccd631cf38fbb3",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Pretentious.lean": {
+      "sha256": "1eb91a464f368f50e099a320dff15d13a8e752ec90e78d421ed99a13a269b41b",
+      "git_blob": "914c22e7881c989c87339cafe29b5d1daa232dae",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/PrimeSamples.lean": {
+      "sha256": "b192dd9301041997c00f9b76af14d36767bd045e3056eaaa12810cdbd7e75df0",
+      "git_blob": "97c729e2618ca9a578a2dccf3a8909b17fd31575",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Products.lean": {
+      "sha256": "fb583d6eea13e35e52b636b1107202bd055ed79eb76a28efe4aecc97621281ec",
+      "git_blob": "d65aac143faffe1dd67b4112b39add00a83afe28",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Reduction.lean": {
+      "sha256": "4cf18d619bc3c8a66441371446152a6b7fdcb310d6b33b44d6881d20f98d85ad",
+      "git_blob": "8e4b6bf5c3a80f796cc6ae590acdc09254d1bbc9",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/SelectedSamples.lean": {
+      "sha256": "157231e58485bfca8334d9cf024202e1cc585850364429a43a8c85ef10c1bd95",
+      "git_blob": "4cf3a7b750ead25a9183c63ccce9afc5aa595d30",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/SieveKernel.lean": {
+      "sha256": "bca7a4f5e45415e71b293bbd9964aaced2f8ecfa808bddbd1250d04ee62064ff",
+      "git_blob": "5e738915b6211e39b500153b433f7fb1f53fc18b",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/SpectralWindow.lean": {
+      "sha256": "b092dc1a77c608ec53b8bf9a231f39065057a5683a6709d55931b6ce72d12c3e",
+      "git_blob": "e650c7ceb172b0d93f79b0c2727f5b73fad9b1f8",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Stretch.lean": {
+      "sha256": "79ce4c694b228207a843ba7ba68a954c6f6c8113a9e03ff26430fefb398786ac",
+      "git_blob": "dc8e4208501ebd35382c20f47bea65cd3d1c3e96",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/UnitAveraging.lean": {
+      "sha256": "447e1ce29a82df5e6371dadc55f0978bfe82a062652c289228dfa988f5e256ec",
+      "git_blob": "ef5438ff23a4e69a800234a66781f8ad14af4b86",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/UnitTail.lean": {
+      "sha256": "05512cb1981ad9ec39f84e3deb53e9fe65ea58053a5235f26a5c07d9d389b887",
+      "git_blob": "8bf3a8c85b5696df1211cccc4b538a9dc92494c1",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/WideBandEnergy.lean": {
+      "sha256": "a4570761ed22b3573749e3ab8b35fff9e623b139c192fde133b2639e5d395f47",
+      "git_blob": "da46934bdff51ef11d888e913ba4ba040216e656",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Windows.lean": {
+      "sha256": "34cb771503422ddc674e0ca1ffd77775ac233622af096588e91c8c6bfae42c13",
+      "git_blob": "fcc3cf14fc0d02b6e33019898b8d8f41e1a316af",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance/Zeta.lean": {
+      "sha256": "45406f734cccfe78e094e9351d6d5ecd2e51b30ea234bdebedde065064657e6c",
+      "git_blob": "1d7541eefe02534e38e8dbb3dcd3495b8c9589fd",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtL2ShortVariance.lean": {
+      "sha256": "c92ff371895355236cb61fc5cab979d8df3348f99293dc336a8437e228193222",
+      "git_blob": "78179d1cc6e03bd3aea1d408222bfac0c30ce7c8",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "bf136d7a5dd7e33797934525c089b667d05cb732"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P001.lean": {
+      "sha256": "cb40202a23c10eb1c84f4fc25bca5a9240d4d71ec0709c0ac4392b24f6dda1ee",
+      "git_blob": "7187d07285255f464fd9bbf169793ebb3cd3f8e1",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P002.lean": {
+      "sha256": "1cea2774c7335065d46bdc610f5d689583380df02aa628cf3e1b0366727237fd",
+      "git_blob": "d296119b7c8ac70d761ef6dd8344d2d12530884e",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P003.lean": {
+      "sha256": "75eee35691796463b3308ce7d5f2f3d04437b9ecb241b4c62bb928c42d9c6076",
+      "git_blob": "588ae9b79a60deba3a16410609ae45cea9cf9097",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P004.lean": {
+      "sha256": "d6a5403dda5a5159816d3a383025502e495ea98a382925e4eb2346fa9a9e7ba7",
+      "git_blob": "e683a36f916585e614244f12f601977d9533182f",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P005.lean": {
+      "sha256": "96c2fd4c0c4c4161e233640888cc73d00e5c2c6995dbd9cd48b1a787e09eb5b7",
+      "git_blob": "d631ac59c4532b08b6dbc07e9ed0805cb88b7b02",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P006.lean": {
+      "sha256": "3126b3431abd8c0d727abd60de44dbbabd9737e083df9f7637ee4178b4f9c790",
+      "git_blob": "e7e289f50e9ce0534e5f8a47839b3d78d7b2038b",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P007.lean": {
+      "sha256": "cb79a20129d8cceeb42efc795fa6d9e149b217943b0c06772a0820d8dc7ce161",
+      "git_blob": "5adad0d19ea6b3049b20e97febf043edefd23ff7",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P008.lean": {
+      "sha256": "26777cfa439c3b08f10e460d185dd28e023d9dc12669a8cc352588ffff4fd50b",
+      "git_blob": "099572fb03b1d8be9116f4c05a32e9f3d8dffff7",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P009.lean": {
+      "sha256": "4c80bbcb76e457e8c67bcdc2608de2cfef70b1f87067b5a58a40e042de3ea533",
+      "git_blob": "0ea2a5d187d29534ad314ab27feba807b021a2d0",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P010.lean": {
+      "sha256": "db1cc0efd88bab0b4a5cd82d94117f51ca9feb3b8b2efca072e82534cbc28808",
+      "git_blob": "dfbfec94e18bba7a935bffbb589e4eb800c19e3e",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P011.lean": {
+      "sha256": "ec8caa5f00fd97f279630dad6f69735c09d6ea376b2e997c34a9794831eac6ae",
+      "git_blob": "6d9e891f1fc0fdd520650c1991e6aef7fcc4b678",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P012.lean": {
+      "sha256": "ed20f7f3d731272d085b85faa5869abda8d15fb8fd84f306f2975b143705dad4",
+      "git_blob": "eaa07c3be6e2580617605a6bc8c50c87cfadf973",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P013.lean": {
+      "sha256": "2c5b4aa0e937b38a0108e429d5c25115816bdf076259fca607af400c35619562",
+      "git_blob": "ddd131a11e78ed1fd3fa3c2172fcee29ed278bdc",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P014.lean": {
+      "sha256": "49f4f1d89ed9c331d7d8df5fcb42b8425d174f4d837e12f77ff975ff2e19a94a",
+      "git_blob": "2f38e258033b5f1a7f4917e7cf59d3b3c6fea804",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P015.lean": {
+      "sha256": "a9412755e957bc4e378b14e8c5c8e6ed8df599b86168b53be1c10496100549d5",
+      "git_blob": "f29ad30c1e6dfa6d6045b62ef3dc6e0ff62a4059",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P016.lean": {
+      "sha256": "44d3a3d0d33e1a2aeb768094ca811dba5f4e954267450e3ba5579a8c133bef8b",
+      "git_blob": "39ab8f3fd3f42d36baa5999cd48117cdb1b39b7f",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P017.lean": {
+      "sha256": "8376c910ff5a4c2400179a1a587b84f16ec59394e6b2fee8fcc1a3a30737bbab",
+      "git_blob": "4c0533ad6306b0a5f2d778eb8906bbfc36a5ce99",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P018.lean": {
+      "sha256": "1822f5a343dd478de60e79c98f72931a06b4feb8d2e86f47f3d3a46c0233cb3a",
+      "git_blob": "6c89619d4ad360a4780d387199ccc9f985190cc6",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P019.lean": {
+      "sha256": "ed672cf0b3e28be4804794622fd291b6f9474b70f0d92e67c7da4763a9c93c7a",
+      "git_blob": "0d490fbbc170d8bfc11d997043560e3d967d8384",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P020.lean": {
+      "sha256": "b91ad0dd6248001bb9b77a41238afef258cd526b0c849383f6d996406f69ce6e",
+      "git_blob": "a05c16b5b130acd403516b955b48f09b16bf2515",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P021.lean": {
+      "sha256": "7b29aa7531bbfc2fc35e747a33290e4d11071eebe4f21043a5536f89a11568bc",
+      "git_blob": "2c3c5611a4741b48ed944298f7335df701e0b580",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P022.lean": {
+      "sha256": "eb13ae780ce4f9144eb75ff75c5dca02e05bd6bb9e8155a5f713c5f99c7982d3",
+      "git_blob": "e7d402b62afa5b7b613513192ff22e7ee7224e30",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P023.lean": {
+      "sha256": "fb0764e0dd9809a248d4e2b107c841392934dc76ddf75f94f027a58cda39f868",
+      "git_blob": "e47c427479d4b0a1e3f734bad0eb8cb1151b070b",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P024.lean": {
+      "sha256": "6ceb941d7cebd82305827571509f7e3916c9a928034534d75c017542b9f8e1a3",
+      "git_blob": "38c06e120d80c74ea719e2bcbcf76aebd98955cb",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P025.lean": {
+      "sha256": "1363cf4f176a72932235ef77d379eb951b39f6e25f71d38eca830e67c8f043a9",
+      "git_blob": "471b78bacb6338a26f2755e4ab22df065bc57363",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P026.lean": {
+      "sha256": "8f548950cc8a35b718a41300bf04841e6ddd3672cea373e3b0e5a601952efa80",
+      "git_blob": "7bd25ac02ed09dce9ea416a804f66771ab6e0ec9",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P027.lean": {
+      "sha256": "c077a5aeb5ba6a916674aca1335d8b4ed0524ed4626b95530546dc8084e9ae81",
+      "git_blob": "328e17c92898f9e08e2216a318fa0f6702b26a74",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P028.lean": {
+      "sha256": "e849bcfab8d375408cbd7c826939081d3367d6a90cd1735d17801627681a7514",
+      "git_blob": "87b076bf1c8e01372ba8198c24012c00246abb39",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P029.lean": {
+      "sha256": "73c5c4281ce5d26c244cd5a82625bcf9685b815c257b162e3440608f277e0d5d",
+      "git_blob": "d30ff268abeb227841d6b20c958c895fe4d1ff59",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P030.lean": {
+      "sha256": "baf8bc7f0dbd37e9e26abd851d3a145c442cbe996e0f9091dca2be39ddab7a0c",
+      "git_blob": "1972765dbb459666ebcb33bf99c3e8d133b1f415",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P031.lean": {
+      "sha256": "ccf2cc21b71ae91e5ae171b80bd840f38219312d54b8dddf75b4da811a2bfbc8",
+      "git_blob": "16099b6ffc88bdcfac7a546c966aaf78616d39f6",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P032.lean": {
+      "sha256": "900aa4b13ec3d7aafcdb4bac18a95d65d0f105e08dcb81208996f62d111fa203",
+      "git_blob": "f797d073504916dc2b8b44ad8c291d9d4622a0b1",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P033.lean": {
+      "sha256": "83d297f31bf168b5cb2dcb0ca1c82c8a54b4eb252531e6204f682d8fedaf6ece",
+      "git_blob": "8eb9b3a1c559a21dba746e1cb06c0c0ef9f157fc",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P034.lean": {
+      "sha256": "d80b982313404b2f4cfd58499aed0950a6dcbf271174468d2703c546c6970470",
+      "git_blob": "42019b94283f1159cde5a64188120b56b515ed2a",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P035.lean": {
+      "sha256": "e1d5e9d20afa1525ac15c894da60f897ac3ae14b7e2c1ecac90b68493339a732",
+      "git_blob": "099d15149bd897290477aaa73ace1b251c3efe10",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P036.lean": {
+      "sha256": "52b4fdb8004e27c8a01ec4f1635608c4e3955bfeef5d4ec3cca6f45c2d86a4d4",
+      "git_blob": "ca63a4b4e1a0f627451cddc9f39dd8ef81c61830",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P037.lean": {
+      "sha256": "5b8e38a9ca7a184cc3087374163d2f582c7fd479d30133051d197cbe7a2dddc7",
+      "git_blob": "670f9e48e1803c8973d88b9d070cb712b20d19f3",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P038.lean": {
+      "sha256": "c672cfe5c3a06f0ba671817524eb9efb01731c7ce288343f2c860950c1723ab3",
+      "git_blob": "dc5ca473297d35586e37222b578dd4de7d309420",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P039.lean": {
+      "sha256": "9c41dd00884105bf935e1cbc653ccf88235e8c84c0817a4052ef461b65e1b7f2",
+      "git_blob": "0882166004b94287719bead32eda11393cddbd80",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P040.lean": {
+      "sha256": "eca5ab6d7708d03b71b4171343166700632072838dd76f9008f4398e1623243c",
+      "git_blob": "d488ae949fa9bcab15eed8911131cdc1c0b70c66",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P041.lean": {
+      "sha256": "386eda709c4af5a3bb2cfd0d584ceda07a410b025596cccc4b33dd1f19d1a92c",
+      "git_blob": "4e1c9dba85b15fe9f28e1f574ff55af9dff4c4de",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P042.lean": {
+      "sha256": "d11ad1e629d4fdae3cab26b7af1a5fd107b0dd8a5caddc029e46d130be8f3bd7",
+      "git_blob": "13872dbc9c01b90a9f6fd4357bbf0dd1782263a0",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P043.lean": {
+      "sha256": "c3eb2a745a01ac8ca6784709b67ca38e93757b71d447c18ec09a2231ae32ee63",
+      "git_blob": "b2419728e92eda01eef837cd6613dcf4b3b47344",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P044.lean": {
+      "sha256": "1bc3d8a9c7720729ca3e850b7359519974e51891c794997ae8dda0e2e6d8e33e",
+      "git_blob": "75a4e85b606617ee577aa2ed9b55dba2b6933ef9",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P045.lean": {
+      "sha256": "8f2d1269c4a7a2ffd976f6fc61c3d4c67175d0586261dbd8058a24e6cad55dc3",
+      "git_blob": "6a08350cabade942b592b59ab27a07c5812fbf27",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P046.lean": {
+      "sha256": "0da54565248925a320b270cdc37f0a2cdea8911896c3b56490719763a5b93c51",
+      "git_blob": "b0d4ba545b9c8f2e5a1affdcb1aff34c8e91aaa5",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P047.lean": {
+      "sha256": "3c3bcdb3d3e863d34e5a4c7c7a9250b7baf1689e37053516886ea5d91411596a",
+      "git_blob": "c8299707c9db5dcf8ab0a2c0cbe528a04af5a07b",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P048.lean": {
+      "sha256": "4b35c5ac751ace29503d1833e3cce61453f45fd0be8282c228917df48041c837",
+      "git_blob": "3f3dbf958f2e72fe3e7373d55a2b08d83a5ff53b",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P049.lean": {
+      "sha256": "0389d57c8cb71ba4dbb39bae3714949b4b2f597872c302ca2e14a3b3387403ad",
+      "git_blob": "43ec07f8d0fcafac2d0f89e271313d8fb364928f",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P050.lean": {
+      "sha256": "18c99d8079f3e2fa6b315cc66b1c09c297f95ce3e4b859431e5ba5b027a1babc",
+      "git_blob": "85e071c9c3919732cf466984b927a991b6ac90bc",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P051.lean": {
+      "sha256": "613ed7e5e08ef3b7143a928d1c64ec789ceec4145eea32ebcd230e0f0d6bf012",
+      "git_blob": "342988410e4c6d549e0d1dcf02567a6d0eb9f9d9",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P052.lean": {
+      "sha256": "e3909e11f672cdc7391cdc36aaaad30b772208731ea05dbc3f235a7442e0419a",
+      "git_blob": "1fcba41038c63be838828a7f18391e5aaa30a877",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P053.lean": {
+      "sha256": "4dde6b48c252cd78165391c5bac63e9b9a587af0a13a838467f02f95e7d7b407",
+      "git_blob": "18c829ab605ba4b8f09f984bc6802f43b8094d70",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P054.lean": {
+      "sha256": "e4824275e3af499adf820d99305d9eb766f1076317c45110838a186f291af89e",
+      "git_blob": "9646dec17499b244d07685f4e5008bbff1fc579e",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P055.lean": {
+      "sha256": "bdb95f3cda36570862f3c33a844dfc3ff83870aab85af2c2c851161b19ea7d77",
+      "git_blob": "c95a05b5e2276cf2083c57e2746d38d7caa92fc0",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential/P056.lean": {
+      "sha256": "f3cbda5ffcfacbf842e350e00dcb62e693ff14e623d466ad68ff6312ca559315",
+      "git_blob": "a674ed81649c92536573d9202fa35a9ae13cfdff",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsMrtShortExponential.lean": {
+      "sha256": "33da941fecb8025f7c2d4f415823f434773e3a32d3039bbbfadccb9564ee5e3c",
+      "git_blob": "f6a62d43f94cc72567f88f5e25f6024d76494bcf",
+      "contributor": "nero-oss",
+      "source_commit": "74204b232a43fda50693fbf806a8d82674521eff"
+    },
+    "Conjectures/Erdos/EpsOai007ForestCoding.lean": {
+      "sha256": "47a065a981a2cadd843dcf88aa1f070396d9857980c25f1f636786f25dabb8e3",
+      "git_blob": "94c574386bf30530d7194fc8c963cf6b9497ad82",
+      "contributor": "dts0",
+      "source_commit": "ec77d17d5bd6fdabff1b80d2f58fd408fca5226e"
+    },
+    "Conjectures/Erdos/EpsOai007RandomPrimeRank.lean": {
+      "sha256": "0e8d10308895121566aa3665ce1df24164ab8ee32a3f4bb76b3d58c92f8aa040",
+      "git_blob": "e2057bfc855d6652978fcb4f22f9553c480023b0",
+      "contributor": "nero-oss",
+      "source_commit": "c2b216f52ff2fbfb5dd2593438a8229559661103"
+    },
+    "Conjectures/Erdos/EpsOai007TruncatedSiteWeight.lean": {
+      "sha256": "bfe786afb2404aa63be641a5ac519f22f3e98cc8d8657464561acc2018eded53",
+      "git_blob": "da2ad46832fa3720f3f87de3d6136a2c68ee3298",
+      "contributor": "mathjiajia",
+      "source_commit": "8c9158dadf5a7886e8ce84c69b4f3a9e5815cfbd"
+    },
+    "Conjectures/Erdos/EpsOai007WitnessCover.lean": {
+      "sha256": "6f7e58b48375cbdfa0e90e74424b2dd9af093406149758f5a6133bcc6fb897c6",
+      "git_blob": "11449006d20ff9db8f111c105a96fbfbdb499ad1",
+      "contributor": "hengbote",
+      "source_commit": "4993bf53e9aa3d2a45636e612d2b785ea052a477"
+    },
+    "Conjectures/Erdos/EpsOai007WordwiseTrace/CenteredWords.lean": {
+      "sha256": "d82e9a04e3b55f526f2391a547c33e3fb0a8a634a2d0384011aa261b0fb0c649",
+      "git_blob": "fa35063128e8975d7715c74c39335de30567654d",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "dbc2eccfd57255ac39f83fb6640ed2e470731d41"
+    },
+    "Conjectures/Erdos/EpsOai007WordwiseTrace/ForestEncoding.lean": {
+      "sha256": "6d01c1dc5e805670f8dffa1c9185fadc9e60bca493981e8c39186c21b2c9b04e",
+      "git_blob": "b94dd40925f19531713ddb73bd3ea06ed19094b8",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "dbc2eccfd57255ac39f83fb6640ed2e470731d41"
+    },
+    "Conjectures/Erdos/EpsOai007WordwiseTrace/WitnessGeometry.lean": {
+      "sha256": "639a2daa4b4af0013fd1817b26589019b9f9987c5375a4980d4ab2f23d880848",
+      "git_blob": "c50a4a8a1473b4c4eeefbad625d46fb2d9e54bcc",
+      "contributor": "yuukiyuri-code",
+      "source_commit": "dbc2eccfd57255ac39f83fb6640ed2e470731d41"
+    },
+    "Conjectures/Erdos/P1201.lean": {
+      "sha256": "6476ff7466d01e5238a6accaf60f61a8e15113ec7f72bcd34f47b335615ad6a9",
+      "git_blob": "22aa9cd5e8914b4e1ba55f45235b6766923b3eb4",
+      "contributor": "kingsznhone",
+      "source_commit": "0120cd5b1a0a834c07588b2629ce4229cf4ac772"
+    },
+    "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic/DelayIntegral.lean": {
+      "sha256": "b86bab270a4ba81998de7681de0914fb35577090bb1f7b4f1433b834c854fed2",
+      "git_blob": "7016647316fd36ad64677ffb23c29e61d803c1f9",
+      "contributor": "fukatou",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic/DickmanEquation.lean": {
+      "sha256": "d831f7c8b80cf7299b5ce435864de1cb5ced0476eb2ae3b08e488a809dc98d48",
+      "git_blob": "c062d3834df4148b5b1469ebd9215b35aa00947d",
+      "contributor": "fukatou",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic/FloorEstimates.lean": {
+      "sha256": "2c15af37ea6c03b3c1d05819fbcdf9d9cf7c08f88a646664ddef243c837995d6",
+      "git_blob": "d452ed06ad747c62fe145d0ea045860593e4194a",
+      "contributor": "fukatou",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic/ModelLimit.lean": {
+      "sha256": "de5fecdf8034d8e0e02f69b1fa3a3a396ba06905e8fd52eb75ab660e4fdffd36",
+      "git_blob": "b64f1dad801c3d98336912bd8a857b2b5ae08fe6",
+      "contributor": "fukatou",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic/PrimeAverages.lean": {
+      "sha256": "6ba5bdb768bf16b71849f3cbabd90d9ba25d8e33984594960617d7076c66f452",
+      "git_blob": "d48a3b1b36d2bc41ba888dc2c4c2099bafde5a9a",
+      "contributor": "fukatou",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic/PrimeIntervals.lean": {
+      "sha256": "d2b1401244cd4fa8bbd79e0579583f7dc6a35062b66b459450b73d63d4a7e185",
+      "git_blob": "983d9e2dcc9a662a4b03c32445526292cc010a63",
+      "contributor": "fukatou",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic/PrimeMeasure.lean": {
+      "sha256": "09cbeabe9c7e89682ebf5ff46a857bf85f8580ac6a5df4a8d4d91a0c6cd5c5f1",
+      "git_blob": "42d96ef397a6f80673736a863f5e5a600793de98",
+      "contributor": "fukatou",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    "Conjectures/Goldbach/DeBruijn1951DickmanSmoothAsymptotic.lean": {
+      "sha256": "af868583a8f501288ea820455a37d52455185e98bddf7ef247bf08b1a5ae7511",
+      "git_blob": "4c8eddbe2750d8f8bcf788929d9f17dfe83af1d7",
+      "contributor": "fukatou",
+      "source_commit": "2f09c5a45f32e9d56a59c110589232434ad90d58"
+    },
+    "Conjectures/Goldbach/DyadicCellShortPrimeFloor.lean": {
+      "sha256": "b1d5cfee4fb5f70fa6d86cf15b1a5d92fb5cfcb4a4f89e025916f42504918c16",
+      "git_blob": "b6dd79c79cf7843ecfc00991356bc50fe1af6cf4",
+      "contributor": "LogTruSoul",
+      "source_commit": "58074f8dcc8f681c066f31da555185ed0f33cd5d"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai01.lean": {
+      "sha256": "135e66f67784818593283221923dbdb98c1189c861186d2282b6940931ba2ca6",
+      "git_blob": "cd55dfd042cb7e1ec870ed5f9bba1236f6e742da",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai02.lean": {
+      "sha256": "dba52803e1d355609e97e10d3c2e874f8c2a5fc8eafe430df7bfd264f51c6dfe",
+      "git_blob": "1fae86a0f4bcd6ab474b526fcc76a2518c8fdf45",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai03.lean": {
+      "sha256": "da99d65250fa47a6ac976eb3e3410ab6da29d6ca3e19fea8d6146029f67d2e95",
+      "git_blob": "3b9c7339289de24fa9fd14966a0262cad46ff6f5",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai04.lean": {
+      "sha256": "1330361a26a44a7916354923f1d93c1e0d6aec624a05b4c66a7cfef1326a6852",
+      "git_blob": "8a176d8625717c6d30b892c2f0f5bbd71073fef8",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai05.lean": {
+      "sha256": "da29ab9ee64481bd30c1a3fd216460859e95543015e002238f731ee45b750f85",
+      "git_blob": "cb41436c0bcd9406ee6e404a589041de8b177d25",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai06.lean": {
+      "sha256": "35f37802ca5c456e9d92b1c216c14d1d74a28cad9f32f9a62e6feb25f34d5cd1",
+      "git_blob": "0528a55e07137c8194c38de013635d09c45fc7c4",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai07.lean": {
+      "sha256": "9ec563d409e2afad9dc67f292f106e4650d75981d8b1055e6638b1d31343ff04",
+      "git_blob": "6b1de659c3f1336860f68ea234743e3cd8ff1063",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai08.lean": {
+      "sha256": "465c41f33f49e1bfeb0678ab7185fff021097cc278120769ca73dba4c78300ee",
+      "git_blob": "c778aed64c7fdef92dae3867c03435cd504f00b5",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai09.lean": {
+      "sha256": "fc52dfcee7db632fb1c64b658d526f18a8703f938b0672ccfb7cb5a2a971dde9",
+      "git_blob": "450320ff06346e3bca41943750fe337fa178fb94",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai10.lean": {
+      "sha256": "977aba38cd8c3239647abc2b7a08adb7cbdb1ac077ad69e4115a1580efd6e9ab",
+      "git_blob": "6541e85a1169f5c028fce71691c3d28fd69f0acb",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai11.lean": {
+      "sha256": "c2b4bce47ec4f6f533ea45368021576c185e2e2c0af938d019d579c7e30de478",
+      "git_blob": "995028e229a71489e41476a3f72419048653d826",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai12.lean": {
+      "sha256": "0432e39941ac7685538892aea735a90cd0dada8df4eaaaf9912941e463ba63a3",
+      "git_blob": "f849a57c585c8ad2c7465495e0d3c4276e244a60",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai13.lean": {
+      "sha256": "07bc295fc5aa5bd80176a0f749e0caee70a40a971928d80e87b059ca22ec4c89",
+      "git_blob": "9300022bdaa2162bf35e408f926e9551560223ca",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai14.lean": {
+      "sha256": "58f2816ba312724df2c4cbed1a77d5fb91eea5c94a8e19ae57f08e4b1bcc2c68",
+      "git_blob": "7dc9a3f7cf1218ef0abcb276a8045682c9a29073",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai15.lean": {
+      "sha256": "e2fdac910f33a29a1122a5cf36a60e7e404f19a7ec48dccc9eeea6daa07f76cf",
+      "git_blob": "d0c072ad61bce1eefa929102730e06d019153140",
+      "contributor": "whymustihaveaname",
+      "source_commit": "cfb771662aad417942aada8c6fad69693d9c7d1b"
+    },
+    "Conjectures/Goldbach/FareyCubeSqrtDensityRatio.lean": {
+      "sha256": "fe26a3a39cb3f69382c1261ac6bd08c7e674f78d3f02bced2017b29bb061d321",
+      "git_blob": "044b6e2a52ee97a2ab430889dfe4f2692268db59",
+      "contributor": "WeiKun",
+      "source_commit": "b1f578d0c524b69ed557d2350e601fea4f2b68e8"
+    }
+  }
+}

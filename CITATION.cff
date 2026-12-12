@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "For the mathematical arguments, cite the preprint and supplement in paper/. For reused Lean proofs, also cite the original contributors in ATTRIBUTION.md."
+title: "Smooth integers in every interval of square-root length"
+type: software
+authors:
+  - name: "lXiaoSel1"
+    website: "https://github.com/lXiaoSel1"
+repository-code: "https://github.com/Goldbach-Proofs/granville-smooth-intervals"
+version: "1.0.0"
+date-released: 2026-12-12
+abstract: "Proposed proof and counting supplement with independently contributed Lean inputs. The formalization of the main result remains open."
