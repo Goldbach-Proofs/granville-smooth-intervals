@@ -1,0 +1,79 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=25mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{182F49}
+\definecolor{link}{HTML}{0D6275}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,pdftitle={Counting smooth integers at the square-root scale},pdfauthor={lXiaoSel1}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Counting supplement}}
+\fancyhead[R]{\small\color{link}Preprint v1}
+\fancyfoot[L]{\small\color{ink}12 December 2026 \enspace / \enspace Candidate proof}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=8000\clubpenalty=8000
+\raggedbottom
+\begin{document}
+{\Large\bfseries\color{ink} Counting smooth integers at the square-root scale\par}\smallskip
+\textbf{lXiaoSel1}\quad \textit{12 December 2026. AI-assisted supplement for independent review.}
+
+This note uses the notation and analytic estimates of the accompanying paper
+\emph{Smooth integers in every interval of square-root length}. In particular, \(P^+(1)=1\) and
+\(\Psi(X,y)=\#\{n\in\mathbb N:1\le n\le X,\ P^+(n)\le y\}\).
+
+\textbf{Corollary.} For every fixed real \(\alpha,c,\epsilon>0\), every sufficiently large real \(x\) satisfies
+\[
+\Psi(x+c\sqrt{x},x^\alpha)-\Psi(x,x^\alpha)
+\gg_{\alpha,c,\epsilon}\frac{\sqrt x}{(\log x)^{\log2+\epsilon}}.
+\]
+Here logarithms are natural and both counting functions use the same threshold.
+
+
+\textbf{Proof.} It suffices to take \(c\le1\) by monotonicity.
+
+\subsection*{\color{ink}Selecting pairs with distinct coordinates}
+Set $N=\sqrt{x}$, $d=\rho(1/(2\alpha))$ and fix the large integer $H$ before sending $N$ to infinity. Use the same short mean $A$, smooth cutoff $N^{2\alpha}$ and continuous tent with plateau $W_H$ as in Section 4 of the main paper, with $A=A_H$. Work on $I=[2HN/c,4HN/c]$. Its size is still a fixed multiple of $N$. Apply Lemma 3.1 of that paper to the nonzero modes and its equation (4.1) with the averaging interval rescaled by the fixed factor $1/c$. Thus
+\[
+ E_H(N)=\sum_{n\in I} W_H(x/n)(A(n)-d)^2,\qquad
+ \lim_{H\to\infty}\limsup_{N\to\infty}E_H(N)/N=0.
+\]
+Indeed the mean of the tent is $\le4/H$, so the normalized untwisted variance is multiplied by at most $8/c+o(1)$.
+
+There are $(dc/(6H)+o_H(1))N$ smooth $m$ in $[cN/(3H),cN/(2H)]$. Call one bad if $(x/m,(x+cN)/m]$ has no smooth integer. For each bad $m$ take all integer starts in $[x/m,(x+cN)/m-H]$. At least $H$ occur. They lie in $I$ once $N$ is large, and $0\le m-x/n\le cN/n\le c^2/(2H)$. The full quotient intervals for different $m$ are disjoint because $cm<N$. Thus the number of bad $m$ is at most $E_H(N)/(Hd^2)$. Fix $H$ such that the upper limit of $E_H(N)/N$ is smaller than $cd^3/48$. For all large $N$ at least $dcN/(12H)$ good $m$ remain. For each good $m$ choose one smooth integer $\ell$ in its quotient interval. All first coordinates are distinct, as are all second coordinates, and both lie in $[1,BN]$, where $B=5H/c$. The products lie in the required half-open interval.
+
+\subsection*{\color{ink}Removing exceptional coordinates}
+For any fixed $\delta>0$, outside $o_B(N)$ exceptional integers $u\le BN$ for each fixed $B>0$ we have $\Omega(u)\le(1+\delta)\log\log N$ counting prime factors with multiplicity. To verify it, average over that range. The number of distinct prime factors at most $N^{1/4}$ has mean $\log\log N+O(1)$ by Mertens, and variance $O(\log\log N)$ by summing the indicators for primes and distinct prime pairs, whose total floor errors are $O_B(N^{-1/2})$. Larger distinct primes contribute at most 5 for large $N$, and the mean number of extra repeated prime factors is bounded by $\sum_p\sum_{a\ge2}p^{-a}<\infty$. Chebyshev and Markov give the assertion.
+
+
+\textbf{An elementary bound.} First discard pairs violating this normal-order bound on either coordinate. Both coordinate projections are injective, so this costs \(o(N)\) pairs at fixed \(H,c,\delta\). Each retained product \(r=m\ell\) has at most
+\[
+ \tau(r)\le 2^{\Omega(r)}=2^{\Omega(m)+\Omega(\ell)}
+ \le(\log N)^{2(1+\delta)\log 2}
+\]
+representations. With \(2\delta\log2\le\epsilon\), division already gives
+\(\gg_{\alpha,c,\epsilon}\sqrt{x}/(\log x)^{2\log 2+\epsilon}\) distinct products, without a short-divisor estimate.
+
+\textbf{Sharper bound.} Return to the original selected pairs. Write \(M=cN/(3H)\). All first coordinates are in \([M,3M/2]\).
+For the second coordinates use the preceding estimate with \(\delta=\epsilon/(2\log2)\). For the first coordinates use the Erdős--Hooley function \(\Delta(v)=\sup_u\#\{d\mid v:e^u<d\le e^{u+1}\}\) on positive divisors. By \href{https://arxiv.org/pdf/2306.08615v4}{Koukoulopoulos and Tao, Theorem 1, p.~2},
+\[
+\sum_{v\le BN}\Delta(v)\ll_B N(\log\log N)^{11/4}.
+\]
+Thus we may discard the \(o(N)\) first coordinates with \(\Delta(m)>(\log\log N)^4\). By the normal-order estimate above, discard the \(o(N)\) second coordinates with \(\Omega(\ell)>(1+\delta)\log\log N\), where \(\delta=\epsilon/(2\log2)\). The remaining family still has \(\gg_{\alpha,c}N\) pairs.
+
+\subsection*{\color{ink}Counting distinct products}
+Fix an attained product \(r\) and \emph{one} retained representation \(r=m\ell\). Every other first coordinate \(m'\) for that product is a divisor of \(m\ell\) in \([M,3M/2]\), and determines its partner. Here we reuse the letter \(d\) for a divisor. Put \(d=\gcd(m,m')\), \(v=m'/d\). Then \(d\mid m\) and \(v\mid\ell\) because \(v\) is coprime to \(m/d\). For fixed \(v\mid\ell\) all possible \(d\) lie in \([M/v,3M/(2v)]\), a subset of \((3M/(2ev),3M/(2v)]\). There are at most \(\Delta(m)\) such divisors, including both possible endpoints of the smaller interval. Hence the multiplicity including the initial pair is bounded by
+\[
+\Delta(m)\tau(\ell)
+ \le(\log\log N)^4 2^{\Omega(\ell)}
+ \le(\log N)^{\log2+\epsilon}
+\]
+for all sufficiently large \(N\). This uses no independence between the two coordinates, nor any assumption that they are coprime. Dividing the number of pairs proves the claim. No effective rate uniform as \(c\) or \(\alpha\) tends to zero is asserted.
+
+\textbf{Additional reference.} D. Koukoulopoulos and T. Tao, \emph{An upper bound on the mean value of the Erdős--Hooley Delta function}, \href{https://doi.org/10.1112/plms.12572}{Proc. London Math. Soc., doi:10.1112/plms.12572}.
+
+\small
+\textbf{Contributions and status.} lXiaoSel1 directed the project and authorized release. OpenAI models carried out mathematical derivations, literature checks, drafting and separate internal proof reviews. This preprint has not undergone external peer review or formal verification.
+\end{document}

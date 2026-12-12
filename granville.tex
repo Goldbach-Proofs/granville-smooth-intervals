@@ -1,0 +1,449 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=25mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{182F49}
+\definecolor{link}{HTML}{0D6275}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,pdftitle={Smooth integers in every interval of square-root length},pdfauthor={lXiaoSel1}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Granville's Challenge Problem 2000}}
+\fancyhead[R]{\small\color{link}Preprint v1}
+\fancyfoot[L]{\small\color{ink}12 December 2026 \enspace / \enspace Candidate proof}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=8000\clubpenalty=8000
+\raggedbottom
+\begin{document}
+{\Large\bfseries\color{ink} Smooth integers in every interval of square-root length\par}\smallskip
+
+\textbf{lXiaoSel1}\quad \textit{12 December 2026. AI-assisted preprint for independent review.}
+
+\section*{\color{ink}Abstract}
+
+We address Granville's Challenge Problem 2000, equation (4.4). A gap in the smooth numbers forces many empty blocks of fixed length \(H\) near \(H\sqrt x\). These blocks occupy a small proportion of all possible starts, but their starts obey a common restriction on the fractional part of \(x/n\). We estimate the mean square of smooth-number counts with this restriction by expanding a periodic weight in Fourier modes. Each nonconstant mode becomes a correlation of two multiplicative functions with opposite Archimedean twists. An appendix gives the fixed-shift correlation estimate needed for these varying functions, using the divisor graph of OpenAI and Ringer's adaptation. The zero mode is controlled by the short-interval theorem of Matomäki and Radziwiłł.
+
+\section*{\color{ink}1. Statement and inputs}
+
+Write \(P^+(n)\) for the largest prime factor of a positive integer, with \(P^+(1)=1\), and let \(\Psi(X,y)\) count positive integers \(n\le X\) with \(P^+(n)\le y\).
+
+\textbf{Theorem.} For every real \(\alpha>0\) there exists \(X_\alpha\) such that, for every real \(x\ge X_\alpha\),
+\[
+ \Psi(x+\sqrt x,x^\alpha)-\Psi(x,x^\alpha)>0 .
+\]
+In particular the lower endpoint is excluded.
+
+This is the formulation in \href{https://dms.umontreal.ca/~andrew/PDF/msrire.pdf}{Granville, Section 4.1, p. 295, equation (4.4)}. \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n3-p06-p.pdf}{Matomäki and Radziwiłł, Corollary 1} obtain a lower bound on an interval of length \(C(\alpha)\sqrt x\). Their bilinear Theorem 2 assumes \(h\ge10\) and has an error containing \(\log\log h/\log h\). We use their one-variable theorem at a large auxiliary length \(H\). The target interval retains coefficient one.
+
+Fix \(\alpha>0\). Throughout set
+\[
+ N=\sqrt x,\qquad f(n)=1_{P^+(n)\le N^{2\alpha}},\qquad
+ d=\rho(1/(2\alpha)),\qquad e(t)=\exp(2\pi i t).
+\]
+The function \(f\) is completely multiplicative and depends on \(N\). The Dickman function \(\rho\) is continuous and strictly positive on \([0,\infty)\), equals 1 on \([0,1]\), and satisfies \(u\rho'(u)=-\rho(u-1)\) for \(u>1\). We use the classical fixed-exponent asymptotic \(\Psi(X,X^{1/u})/X\to\rho(u)\) for every fixed \(u>0\), recalled in the same paper before Corollary 6. For any fixed \(0<a<b\),
+\[
+ \sum_{aN\le n\le bN} f(n) = (b-a)dN+o(N).
+ \tag{1.1}
+\]
+Indeed at \(X=aN\) or \(bN\) the exponent \(\log(N^{2\alpha})/\log X\) tends to \(2\alpha\). Squeeze between two fixed exponents and use continuity. Endpoint rounding costs \(O(1)\).
+
+We record the two analytic short-interval inputs with the uniformity used here.
+
+\par\noindent\(\bullet\)\enspace \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n3-p06-p.pdf}{Matomäki and Radziwiłł, Theorem 1}. For a real multiplicative \(g\) bounded in absolute value by 1, \(2\le H\le X\), and \(\varepsilon>0\), the mean on \([n,n+H]\) with denominator \(H\) differs from \(X^{-1}\sum_{X\le m\le2X}g(m)\) by at most \(\varepsilon+O(\log\log H/\log H)\) for large \(H\), with at most
+\[
+ O\left(\frac X{\varepsilon^2}
+  \left(\frac{(\log H)^{1/3}}{H^{\varepsilon/25}}
+        +(\log X)^{-1/50}\right)\right)
+\]
+exceptional integer starts in \([X,2X]\).
+\par\noindent\(\bullet\)\enspace \href{https://arxiv.org/pdf/1503.05121v3}{Matomäki, Radziwiłł and Tao, Theorem 1.7, corrected version 3}. Write
+\[
+ \mathcal M(g;Z,Q)=
+ \inf_{\substack{|v|\le Z,\ q\le Q\\\chi\bmod q}}
+ \sum_{p\le Z}\frac{1-\Re(g(p)\overline{\chi(p)}p^{-iv})}{p},
+\]
+where \(\chi\) runs over Dirichlet characters. For \(Z\ge D\ge10\), \(Q=\min((\log Z)^{1/125},(\log D)^5)\), and a complex multiplicative \(g\) bounded in absolute value by 1, one has
+\[
+ \sup_\theta \int_0^Z
+ \left|\sum_{u\le n\le u+D}g(n)e(\theta n)\right|du
+ \ll ZD\left(e^{-\mathcal M(g;Z,Q)/20}
+         +\frac{\log\log D}{\log D}+(\log Z)^{-1/700}\right).
+ \tag{1.2}
+\]
+The supremum is outside the integral. Both short-interval estimates have absolute constants.
+
+Other classical inputs are the van der Corput second derivative test and differencing inequality, Mertens' prime harmonic estimate, and the prime number theorem for fixed progressions modulo five. In the latter we use \(\sum_{p\le t,\ p\equiv a\bmod5}\log p=t/4+O(t\exp(-c\sqrt{\log t}))\) for \(5\nmid a\), a fixed-modulus case of Siegel–Walfisz (see Davenport, \emph{Multiplicative Number Theory}, 3rd ed., §22). Prime powers of exponent at least two contribute \(O(\sqrt t\log^2 t)\).
+
+Appendix A proves a correlation lemma using the arguments in \href{https://raw.githubusercontent.com/openai/math/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf}{OpenAI, Part I, Sections 4–8} and \href{https://github.com/StefanRinger/erdos-borwein-lambert-digits/blob/c71cbfc0124c4b0a50bb669d94f092af56ac11f6/paper/sections/two_point_estimate.tex}{Ringer, Appendix E, particularly Proposition E.2}. The fixed-function quantifiers of the former's Theorem 1.2 do not themselves give the needed moving-function conclusion. Here all auxiliary primes are fixed before \(N\) tends to infinity. Periodic averaging over residues suffices, and two vertex copies encode directed correlations.
+
+\section*{\color{ink}2. The distance of the twists}
+
+\textbf{Lemma 2.1.} Suppose \(Z\asymp N\), \(|t|\asymp N^2\), with fixed positive comparison constants, and \(Q\) is fixed. Then \(\mathcal M(g;Z,Q)\to\infty\) uniformly for \(g(n)=n^{it}\) or \(f(n)n^{it}\).
+
+\textbf{Proof.} The primes above \(N^{2\alpha}\) in the defining sum have bounded reciprocal mass by Mertens for fixed \(\alpha\), so take the pure twist. If the assertion fails, on a subsequence a fixed character \(\chi\) and suitable \(|v|\le Z\) give bounded distance. Let \(r\) be the order of \(\chi\). The inequality \(1-\Re(z^r)\le r^2(1-\Re z)\) on the unit circle, with the finitely many primes dividing the modulus treated separately, yields
+\[
+ \sum_{p\le Z}\frac{1-\cos(w\log p)}p=O(1),\qquad
+ w=r(t-v),\qquad |w|\asymp N^2 .
+\]
+At \(\sigma=1+1/\log Z\), the Euler product implies \(|\zeta(\sigma+iw)|\gg\log Z\). In fact the logarithm of \(\zeta(\sigma)/|\zeta(\sigma+iw)|\) is bounded by the displayed sum plus bounded contributions from higher prime powers and the tail \(\sum_{p>Z}2p^{-\sigma}\). The latter bound follows by partial summation using \(\pi(u)\ll u/\log u\) and the substitution \(\log u/\log Z\). Also \(\zeta(\sigma)\ge1/(\sigma-1)\).
+
+For completeness, let \(V=|w|\) and fix \(0<\epsilon<1/2\). Euler summation at \(V^2\) gives a tail \(O(1)\), with integral term \(O(1/V)\) and error \(O((1+V)/V^2)\). Terms up to \(V^\epsilon\) have absolute sum at most \(\epsilon\log V+O(1)\). On every subinterval of \([M,2M]\), \(V^\epsilon\le M\le V^2\), the unweighted sums of \(e(-w\log n/(2\pi))\) are \(o_\epsilon(M)\) uniformly. Indeed choose the least \(k\ge2\) with \(V\le M^{k-1/2}\). Then \(k=O_\epsilon(1)\) and the absolute \(k\)th derivative is comparable to \(\lambda=V/M^k\), where
+\[
+ M^{-3/2}\le\lambda\le M^{-1/2}.
+\]
+For \(k=2\) the lower bound follows from \(M\le V^2\). For \(k>2\) it follows from minimality.
+
+More generally a phase with \(k\)th derivative of constant sign and magnitude between fixed positive multiples of \(\lambda\) has sums \(o(M)\) on such subintervals if \(\lambda=o(1)\) and \(M^2\lambda\to\infty\). The case \(k=2\) follows from the second derivative bound \(O(M\sqrt\lambda+1/\sqrt\lambda)\). For \(k>2\), van der Corput differencing with any fixed number \(R\) of shifts reduces the squared sum divided by \(M^2\) to \(O(1/R)\) plus \(O(1/R)\) times the sum of the absolute differenced sums divided by \(M\). At each fixed positive shift \(j\le R\) the difference has \((k-1)\)st derivative of constant sign and size comparable to \(j\lambda\), by integration. Induction and then \(R\to\infty\) prove the claim. Uniformity follows by subsequences with fixed \(k\).
+
+Partial summation over \(O(\log V)\) dyadic pieces gives \(o_\epsilon(\log V)\) for the remaining Dirichlet sum. Let \(\epsilon\to0\). As \(\log V\asymp\log Z\), this contradicts the lower bound. \(\square\)
+
+\section*{\color{ink}3. Reciprocal phases and fixed shifts}
+
+\textbf{Lemma 3.1.} For fixed positive integers \(i,j\), fixed \(k\in\mathbb Z\setminus\{0\}\) and \(0<a<b\),
+\[
+ \sum_{aN<n\le bN} f(n+i)f(n+j)e(kN^2/n)=o(N).
+ \tag{3.1}
+\]
+Either or both indicators may be omitted.
+
+\textbf{Proof.} First fix a positive integer \(h\), let \(t=2\pi kN^2/h\), and choose \(f_-,f_+\) independently from \(\{1,f\}\). Put
+\[
+ g_-(n)=f_-(n)n^{-it},\qquad g_+(n)=f_+(n)n^{it}.
+\]
+For each fixed \(C>0\) use Appendix A with \(U=CN\). The functions are completely multiplicative, bounded by one, and \(g_-(p)g_+(p)=1\) at each fixed prime once \(N\) is sufficiently large. Fix any sufficiently large integer \(L\) and consider all \(D,Y\) in (A) of that appendix. Take \(Z=\lfloor Y\rfloor+1\), so \(Z\asymp_{C,L}N\), eventually \(Z\ge D\), and the parameter \(Q\) of (1.2) is at most \((2L)^5\). Lemma 2.1 gives divergence uniformly for these parameters as \(N\) tends to infinity with \(L\) fixed. For \(v<u<v+1\) and integer \(D\), the integers in \([u,u+D]\) are \(v+1,\ldots,v+D\). Hence the left side of (A) is at most the left side of (1.2), since translating the exponential changes only a unit factor. Here \(Z\le2Y\) for large \(N\) and
+\[
+ \frac{\log\log D}{\log D}\ll(\log L)L^{-199/200}.
+\]
+The two other error terms tend to zero at fixed \(L\). Thus (A) holds with an absolute \(B_0\) for every sufficiently large fixed \(L\), eventually in \(N\). The appendix gives
+\[
+ \sum_{n\le CN} f_-(n)f_+(n+h)\exp(it\log(1+h/n))=o(N).
+\]
+There is no requirement of cancellation uniformly in \(h\) or \(k\).
+
+Subtract two prefixes. Any fixed continuous multiplier of \(n/N\) on \([a,b]\) can be inserted by uniform approximation by step functions and the bound of one on the summands. Uniformly there,
+\[
+ \frac{t}{2\pi}\log(1+h/n)
+  =\frac{kN^2}{n}-\frac{khN^2}{2n^2}+O_{a,h,k}(N^{-1}).
+\]
+Remove the second term by the continuous multiplier \(e(kh/(2(n/N)^2))\). This proves the estimate with labels at \(n,n+h\). For \(i<j\) translate by \(i\) and take \(h=j-i\), using \(N^2/(m-i)=N^2/m+iN^2/m^2+O_{a,i}(N^{-1})\) with \(m=n+i\). The correction again depends continuously on \(m/N\), and moving either summation endpoint by \(i\) costs \(O_i(1)\). Symmetry gives \(j<i\). For \(i=j\) use \(f^2=f\), take \(h=1\) and omit the second label. The same choices yield the assertions with fewer indicators. \(\square\)
+
+\section*{\color{ink}4. The location of exceptional blocks}
+
+For an integer \(H\ge5\), define \(I_H=[2HN,4HN]\) and \(A_H(n)=H^{-1}\sum_{i=1}^H f(n+i)\). By the real short-interval theorem in Section 1,
+\[
+ \lim_{H\to\infty}\limsup_{N\to\infty}
+ \frac{1}{2HN}\sum_{n\in I_H}(A_H(n)-d)^2=0.
+ \tag{4.1}
+\]
+Indeed take \(X=2HN\), first fix any positive tolerance, and use (1.1) for the long mean at fixed \(H\). The extra endpoint in the inclusive sum changes its average by at most \(1/H\). The exceptional fraction tends to zero in the stated iterated limits, the squared discrepancy is at most one, and finally the tolerance tends to zero.
+
+Take a continuous periodic function \(W_H\) with values in \([0,1]\), equal to one for distance to the nearest integer at most \(1/H\), zero for distance at least \(2/H\), and linear in between. Its mean \(\mu_H\) is at most \(4/H\). We claim
+\[
+ \sum_{n\in I_H}W_H(N^2/n)(A_H(n)-d)^2
+ =\mu_H\sum_{n\in I_H}(A_H(n)-d)^2+o_H(N).
+ \tag{4.2}
+\]
+For a trigonometric polynomial, expand the square and apply Lemma 3.1 to every nonconstant Fourier mode. For general \(W_H\), uniform approximation to accuracy \(\epsilon\) changes the two sides by at most \(2\epsilon(2HN+1)\) in total. Keep \(H\) fixed while taking \(N\to\infty\), then let \(\epsilon\to0\). Together (4.1) and (4.2) show that the weighted sum divided by \(N\) has iterated upper limit zero.
+
+Suppose now that the theorem fails for the fixed \(\alpha\), along a sequence \(x=N^2\to\infty\). For every fixed \(H\), equation (1.1) supplies
+\[
+ \left(\frac{d}{6H}+o_H(1)\right)N
+\]
+smooth integers \(m\in[N/(3H),N/(2H)]\), with smoothness threshold \(N^{2\alpha}\). Each gives at least \(H\) integer starts
+\[
+ n\in[x/m,(x+N)/m-H],
+\]
+since this closed interval has length at least \(H\). These starts lie in \(I_H\) for large \(N\). Distinct \(m<m'\) give disjoint sets since \((x+N)/m'<x/m\) follows from \(m<N\). At each such start,
+\[
+ 0\le m-\frac xn\le\frac Nn\le\frac1{2H},\qquad W_H(x/n)=1.
+\]
+For every \(1\le i\le H\), the integer \(m(n+i)\) is strictly above \(x\) and at most \(x+N\). Since \(m\) is smooth, the assumed gap forces \(f(n+i)=0\), hence \(A_H(n)=0\). Thus along this sequence the weighted sum in (4.2) is at least
+\[
+ (d^3/6+o_H(1))N .
+\]
+This holds for every fixed \(H\) and contradicts the vanishing iterated upper limit since \(d>0\). This proves the theorem, subject to the correlation lemma proved next. \(\square\)
+
+\clearpage\section*{\color{ink}Appendix A. A fixed-shift correlation lemma for moving functions}
+
+The divisor graph, centering, moment estimate and forest encoding below follow OpenAI, Part I, Sections 4–8, with the truncated prime supplies of Ringer, Appendix E, cited in Section 1. We give the special case required for Lemma 3.1, including the argument with a common finite residue space and two vertex copies. All notation in the appendix is local.
+
+\subsection*{\color{ink}Statement and setup}
+
+Let \(U\to\infty\), \(h\) be a fixed positive integer, and \(g_-,g_+\) be completely multiplicative, bounded by one, and possibly different at each \(U\). Suppose \(g_-(p)g_+(p)=1\) for every fixed prime \(p\) once \(U\) is large enough in terms of \(p\). For all sufficiently large fixed integers \(L\) suppose that, eventually as \(U\to\infty\),
+
+\[
+\sup_\theta\sum_{1\le v\le Y}
+\left|\sum_{m=1}^D g_-(v+m)e(\theta m)\right|
+\le B_0YD L^{-4/5}
+\tag{A}
+\]
+
+for all integers \(e^{L^{.995}}/2\le D\le e^{2L}\) and reals \(U/e\le Y\le Ue^{2L}\), where \(B_0\) is independent of \(L\). Then
+
+\[
+ F(U)=U^{-1}\sum_{n\le U}g_-(n)g_+(n+h)\longrightarrow0.
+\tag{B}
+\]
+
+Here and below positive-integer sums start at one. The hypotheses for the application were checked in Section 3. For each fixed shift, both \(h\) and \(B_0\) may enter bounds with subscript \(h,B_0\).
+
+Fix a large absolute constant \(W\ge10\), chosen below before \(L\). Put
+\[
+ \delta=1/200,\quad \tau=\delta/(6W),\quad J=\lfloor\tau\log L\rfloor,\quad
+ \eta=e^{-J},\quad K=e^{4J},\quad Y_i=L^{1-\delta}e^{6Wi},\quad H=e^{Y_0}.
+\]
+Use \(J\) prime sets \(P_i\), \(1\le i\le J\), given by \(p\equiv1\bmod5\), \(Y_{i-1}\le\log p<Y_i\). Put \(P=\bigcup_iP_i\). A tuple \(d\) is a product of one prime from each \(P_i\). Use the disjoint prime set \(Q=\{L<p\le e^L:p\not\equiv1\bmod5\}\) for squarefree products \(q\), including \(1\). For \(L\) large all primes used are coprime to \(h\). The standard fixed-modulus prime number theorem in classes modulo five, with weighted error \(O(xe^{-c\sqrt{\log x}})\), and partial summation give
+\[
+ V_i=\sum_{P_i}p^{-1}=\tfrac32 W+o(1)\in[W,2W],\quad
+ V_*=\prod_i V_i,\qquad \log d\le\sum_iY_i<2L.
+\]
+The error is uniform since the integrated error from \(H\) onwards tends to zero. Write
+\[
+ u(q)=4^{\omega(q)},\quad S=\sum_q u(q)/q=\prod_{p\in Q}(1+4/p),
+ \quad w(n)=5^{\omega_Q(n)}=\sum_{q\mid n}u(q).
+\]
+A subscript on \(\omega\) restricts the distinct prime factors counted. For integers \(0\le j\le100L/\eta\) let
+\[
+ \mathcal B_j=\{(d,q):\omega(q)\le100\log L,\quad
+                  j\eta\le\log(dq)<(j+1)\eta\},\quad T_j=Ue^{j\eta}.
+\]
+Under the probability weights \(u(q)/(qS)\) the individual primes are present independently with probabilities \(4/(p+4)\). The same prime number theorem gives expected \(\omega(q)\le4\log L\) and expected \(\log q\le4L\) for large \(L\). By Markov, the two conditions \(\omega(q)\le100\log L\) and \(\log q\le98L\) simultaneously hold with probability at least half. Hence
+\[
+ SV_*/2\le S_0=\sum_{j,(d,q)\in\mathcal B_j}u(q)/(qd)\le SV_*.
+\tag{1}
+\]
+
+Whenever only residues are involved, average over a common origin uniformly modulo \(\prod_{p\in P\cup Q}p\), taking every translate from that origin. Its coordinates are independent by CRT. Every fixed finite residue test, with any fixed translates and weights, has its exact product-law mean in the limit \(U\to\infty\) over origins in a prefix of length \(T_j+O_L(1)\). This use of periodicity comes only after discarding or separating arbitrary function values. Constants in \(o_{U\to\infty}(1)\) may depend arbitrarily on all parameters fixed beforehand.
+
+\subsection*{\color{ink}Centering}
+
+Set \(a_d(n)=\prod_{p\mid d}(1_{p\mid n}-1/p)\) and
+\[
+ C_j=T_j^{-1}\sum_{n\le T_j}\sum_{(d,q)\in\mathcal B_j}
+ u(q)1_{q\mid n}a_d(n)g_-(n)g_+(n+hqd).
+\]
+We claim
+\[
+ \left|\sum_j C_j-S_0 F(U)\right|
+ \ll_{h,B_0} SV_*(\eta+U^{-1}+2^J\eta^{-1}L^{-1/20}).
+\tag{2}
+\]
+In the expansion of \(a_d\), retaining all divisibility conditions gives \(n=qdm\). The two multipliers at \(qd\) cancel, so the corresponding summand is \(u(q)F(T_j/(qd))/(qd)\). Here \(F(V)\) means the prefix at \(V\) with the functions at \(U\) held fixed. Replacing \(V\in(Ue^{-\eta},U]\) by \(U\) costs \(O(\eta+U^{-1})\).
+
+For a nonempty set of columns using constant terms, let \(z\) be the product of their primes and \(d'=d/z\). For fixed \(j,q,d'\) write \(n=qd'v\). Apart from a sign and the coefficient \(u(q)/(qd')\), the sum becomes
+\[
+ \frac1Y\sum_{v\le Y}\sum_z z^{-1}g_-(v)g_+(v+hz),\qquad
+ Y=T_j/(qd'),\quad Ue^{-\eta}z<Y\le Uz .
+\]
+The distinct \(z\) lie between \(H\) and \(e^{2L}\), in at most two dyadic pieces \([D,2D)\), and are free of prime factors below \(y=e^{L^{.99}}\).
+
+On each piece set \(B(t)=\sum_z z^{-1}e(hzt)\). Then
+\[
+ \|B\|_\infty\ll L^{-.99},\qquad \int_0^1 |B|^4\ll D^{-1}L^{-3.96}.
+\]
+For the first estimate sieve one variable on \([D,2D)\). For the fourth moment, by orthogonality sieve three variables and their combination \(z_1+z_2-z_3\), dropping its interval restriction. For \(m=1,4\) forms the prohibited density modulo \(p\le y\) is \(m/p+O(p^{-2})\) by pairwise linear independence in the four-form case. It is always less than one, as all-ones values show. Even inclusion-exclusion to order \(r=2\lceil500\log L\rceil\) bounds the surviving fraction by the product of allowed densities plus the next elementary symmetric sum and a boundary error. The product is \(O((\log y)^{-m})\) by Mertens. The next sum is at most \((5e\log L/(r+1))^{r+1}\). The boundary error is \(D^{-1}\exp(O(L^{.99}\log L))\) by CRT, since each modulus is at most \(y^r\), the number of terms at most \((1+y)^{r+1}\), and the discrepancy in a fixed-dimensional box for residue events is \(O(y^r/D)\). Both errors are negligible.
+
+Translate \(v\) by \(1\le m\le D\) and average, costing \(O(D/Y)\), then impose \(a=m+hz\) by Fourier integration. This gives the normalized integral
+\[
+ \frac1{YD}\sum_{v\le Y}\int_0^1 B(t)
+ \left(\sum_{m=1}^D g_-(v+m)e(tm)\right)
+ \left(\sum_{a=1}^{(2h+1)D}g_+(v+a)e(-ta)\right)dt .
+\]
+On \(|B|\le L^{-1.05}\), Parseval and Cauchy give \(O_h(L^{-1.05})\). The remaining frequencies have measure \(O(D^{-1}L^{.24})\). There the supremum bound for \(B\), the trivial bound for the second sum and (A) for the first give \(O_h(B_0 L^{.24-.99-.8})\). Summing the scalar weights over \(q,d'\) costs at most \(SV_*\) in each bin for each column choice. The \(O(L/\eta)\) bins and at most \(2^J\) column choices give (2).
+
+\subsection*{\color{ink}Deleting exceptional sites}
+
+For each \(d\) define \(r_j(n,d)\) as the fraction of \(w(n)\) from divisors \(q\) with \(j\eta\le\log(qd)<(j+1)\eta\), without the degree limit. Under the product measure tilted by \(w/S\),
+\[
+ \mathbb E^* \sum_j r_j(n,d)^2\ll L^{-1}.
+\tag{3}
+\]
+Indeed a prime of \(Q\) is available independently with probability \(5/(p+4)\). Choose two divisors by independently retaining each available prime with probability \(4/5\) for each draw. Their log ratio \(Z\) has characteristic function
+\[
+ \phi(t)=\prod_{p\in Q}\left(1-\frac8{5(p+4)}(1-\cos(t\log p))\right).
+\]
+All factors are nonnegative. For \(|t|\le2\), the fixed-modulus PNT and partial summation yield
+\[
+ \sum_{p\in Q}\frac{1-\cos(t\log p)}p
+ =\frac34\int_{\log L}^L(1-\cos(ty))\frac{dy}y+O(1)
+ =\frac34\log\frac{1+L|t|}{1+|t|\log L}+O(1).
+\]
+The first error is uniform by the integrable differentiated weight against the PNT remainder. The second follows by splitting at argument one and integrating by parts. Thus \(\phi(t)\ll(1+L|t|)^{-6/5}+(\log L/L)^{6/5}\). The two draws in one bin imply \(|Z|\le1\), whose indicator is majorized by \((\sin Z/Z)^2/\sin^2(1)\). Its triangular Fourier kernel on \([-2,2]\) gives (3) by integration.
+
+Allow an additional survival predicate \(\sigma_j(n)\) on translates of the product space, with failure probability at most \(\exp(-L^{.995}/2)\), specified below. Define
+\[
+ t_j(n,d)=1_{\omega_Q(n)\le400\log L}1_{r_j(n,d)\le K/L}\sigma_j(n),
+ \qquad e_P(n)=1_{\omega_P(n)\le6WJ}.
+\]
+Insert \(t_j(n,d)e_P(n)\) at both endpoints in \(C_j\), obtaining \(C_j^\circ\). Then
+\[
+ \limsup_{U\to\infty}\frac{\sum_j|C_j-C_j^\circ|}{SV_*}
+ \ll 2^J(K^{-1}+L^{-100}+e^{-2WJ})+e^{-L^{.9}} .
+\tag{4}
+\]
+To check this, remove the functions in absolute value, and bound \(|a_d|\) by \(a_d^+=\prod_{p\mid d}(1_{p\mid n}+1/p)\). Both \(a_d^+\) and the \(q\)-indicator agree at both ends, so either endpoint has identical mean by translation for each edge. Work at its departure. The mean of \(a_d^+\) is \(2^J/d\), independently of the \(Q\) coordinates. Under the \(w/S\) tilt, \(\omega_Q\) has mean at most \(4\log L\) for large \(L\), giving tail \(L^{-400+4(e-1)}\) by exponential Markov. The rejected fraction for the \(r_j\) cut is bounded in expectation by \((L/K)\mathbb E^*\sum_jr_j^2\ll K^{-1}\). Under the separate \(da_d^+/2^J\) tilt, the selected tuple accounts for at most \(J\) divisibilities. The remaining \(P\) primes have total mean at most \(2WJ\). Exponential Markov bounds the degree failure by \(\exp(-6WJ+J+2(e-1)WJ)\le e^{-2WJ}\). For these three estimates sum \(1/d\) over tuples. For failure of \(\sigma_j\) use Cauchy on a single bin. The unrestricted positive row is at most \(w\prod_i(\omega_{P_i}+V_i)\), with second moment at most \(\prod_{Q}(1+24/p)\prod_i(4V_i^2+V_i)=L^{O_W(1)}\). The resulting exponentially small cost survives summation over bins. This proves (4).
+
+
+\subsection*{\color{ink}Two-copy graph and a high-moment estimate}
+
+Fix one bin and omit its subscript where unambiguous. Set \(s=\lfloor L^{1/10}\rfloor,\ k=\lfloor L\rfloor,\ M=\lceil e^{103L}\rceil\). On a block of \(M\) consecutive positions take two copies numbered 0 and 1. For each tuple \(d\) form a real symmetric matrix \(B_d\). The only possible edge runs from copy 0 at \(n\) to copy 1 at \(n'=n+hqd\), with both positions in the block and \((d,q)\) in the bin. Its entry in both directions is
+\[
+ \frac{L u(q) t_j(n,d)t_j(n',d)}{\sqrt{w(n)w(n')}}1_{q\mid n}a_d(n).
+\tag{5}
+\]
+A step therefore has signed displacement \(D_i=\pm hq_i d_i\) and changes copies. All divisibilities for \(q_i d_i\) agree at either end. We allow either sign in upper counts even if actual paths have alternating signs. Introduce a block matrix indexed by tuples,
+\[
+ \mathcal H_{d,d'}=1_{d\ne d'}B_{d'}.
+\]
+We prove, in the product measure on the starting origin,
+\[
+ \mathbb E\|\mathcal H^k\|_{\rm HS}^2\le
+       [K(C_2\sqrt W)^J]^{2k}
+\tag{6}
+\]
+for absolute \(C_2\), with threshold for \(L\) allowed to depend on \(W,h\). The degree projection \(e_P\) is absent from (5).
+
+\subsubsection*{\color{ink}Words to delete}
+
+A sequence of numerical steps is positive at a starting site if \(q_i d_i\) divides the position just before each step. A forbidden word of length \(3\le m\le s\) has consecutive tuples different, the appearances of each tuple prime contiguous, and a prime \(p\mid d_1\), \(p\nmid d_m\), with
+\[
+ p\mid D_a+\cdots+D_m,\qquad 1<a<m.
+\]
+It is minimal if no shorter contiguous part is forbidden in either orientation. Set \(\sigma_j(n)=0\) precisely when a positive minimal forbidden word starts at \(n\), testing all signs without copy or block restrictions. This test uses only the residues.
+
+Here are counting conventions used several times. In \(R\le4L\) steps there are \(O(R\log L)\) prime slots since the bin bounds \(\omega(q)\) and \(J\le\log L\). Identifications among slots can be counted by at most \(u^u\) for \(u\) slots. Thus signs, partitions, polynomially many choices per slot, and the factors \(Lu(q_i)\) together cost at most \(\exp(O(R\log^2 L))\). One reciprocal weight for each distinct prime permits summing all numerical choices within the same bound by Mertens. We can enlarge these sums by allowing additional coincidences after recording the original partition. A tuple prime \(z\) constrained by \(az+c\equiv0\bmod p\), with \(p\) a different tuple prime and \(p\nmid a\), instead contributes at most \((1+L)/H\). Indeed \(z\in[H,e^L]\) lies in one progression of modulus \(p\ge H\). This bound iterates for constraints ordered so that later eliminated variables in the list are absent from every earlier constraint, including its modulus. Sum from the end and keep the coefficient invertibility requirement until the corresponding sum.
+
+Positivity costs at most one reciprocal per distinct prime by independence. In a forbidden word, a column changing on the final step introduces a prime appearing only on that step. It enters the indicated suffix sum with invertible coefficient modulo \(p\), as \(p\nmid hq_m d_m\). The preceding count and a union bound over words and suffixes give failure probability \(\le \exp(O(s\log^2 L))(1+L)/H\le\exp(-L^{.995}/2)\) for the extra predicate.
+
+\subsubsection*{\color{ink}Expansion and integration}
+
+The squared Hilbert–Schmidt norm pairs two length-\(k\) paths with the same endpoints and tuple copy indices. Reverse the second path, using symmetry of \(B_d\). This gives closed words of \(2k\) steps with unequal adjacent tuples inside each half. Fixing a starting vertex and external tuple indices costs at most \(2M|\{d\}|^2\le e^{108L}\) since tuples are distinct integers below \(e^{2L}\). The numerical word determines all intermediate tuple choices. Extra join and copy conditions only restrict the set of words. Bound the sum by the sum of absolute expectations for individual valid words.
+
+For the positions \(n_i=n_1+\sum_{a<i}D_a\), after pairing all square roots by closure the integrand is
+\[
+ R\,G\prod_i a_{d_i}(n_i),\qquad G=\prod_i\sigma_j(n_i).
+\]
+Here \(R\ge0\) contains the factors \(Lu(q_i)1_{q_i\mid n_i}/w(n_i)\) and both endpoint cuts on \(Q\) from (5). It depends on no tuple residue, although the numerical steps depend on the tuple values. Every survival indicator duplicated by adjacent edges is just its own square.
+
+Call a tuple prime occurring only once a singleton and write \(S_1\) for their count. For every other occurrence expand its centered term either as a divisibility indicator (lit) or as \(-1/p\) (unlit). Let \(U_0\) count the unlit occurrences. Incompatible tests for one lit prime give zero. In one product-law draw, overwrite each lit nonsingleton coordinate by its required residue. For singleton coordinates use the alternating sum \(\Delta G\) of \(G\) over the choices to force the required residue or leave that coordinate as drawn, giving the latter choice a minus sign. Integrating a uniform coordinate against \(1_{Z=a}-1/p\) gives \(p^{-1}\mathbb E(F(a)-F(Z))\). Applying this to all singletons shows that the absolute contribution of each designation is at most
+\[
+ \prod_{\rm singleton}p^{-1}
+ \prod_{\rm nonsingleton}p^{-\#\mathrm{unlit}(p)-1_{\#\mathrm{lit}(p)>0}}
+ \ \mathbb E(R|\Delta G|).
+\tag{7}
+\]
+All overwrites refer to residue coordinates, never prime values. The crude bound \(|\Delta G|\le2^{S_1}\), dropping all but the \(Q\)-divisibilities and factors \(Lu(q_i)\) in \(R\), permits the counting bound \(\exp(O(L\log^2 L))\) including external indices. Each distinct \(Q\) prime supplies one reciprocal in probability.
+
+\subsubsection*{\color{ink}Three negligible classes}
+
+First, for \(U_0>L^{1/50}\), (7) has at least \(U_0/2\) reciprocal powers beyond one per distinct tuple label. This follows because an entirely unlit nonsingleton has multiplicity at least two. The extra factor \(H^{-U_0/2}\) beats the crude count.
+
+Second, in one column fix the slot partition, all other columns, signs and \(Q\)-products. If \(z_a\) denotes the abstract label in slot \(a\), put \(t_a'=D_a/p_{z_a}\), independent of all prime values of this column. Work in the real vector space with coordinate vectors \(e_z\) for its labels, and let \(v(i)=\sum_{a<i}t'_a e_{z_a}\). Each pair of lit uses \(i,i'\) of a label \(z\) defines two vectors
+\[
+ e_z,\qquad v(i)-v(i').
+\]
+Suppose there are \(r=\lfloor L^{1/50}\rfloor\) such pairs with all \(2r\) vectors linearly independent. The difference rows retain rank \(r\) after deleting the \(r\) control columns of their distinct labels. Choose an invertible integer minor \(A\) on \(r\) further columns. Their primes \(y\), the control primes \(c\), and all other fixed values must satisfy
+\[
+ c_i\mid(Ay+b(c))_i\quad (1\le i\le r)
+\]
+by consistency of lit divisibilities at the two departures in each pair.
+
+To estimate the reciprocal sum, drop bin and closure restrictions on these variables, preserving the original size bounds on other columns and \(Q\)-products, and allow numerical coincidences. The normalized reciprocal laws for the \(2r\) variables are now independent with maximum atom \(\le H^{-1}\) by \(V_i\ge1\). Conditional on \(c\), use a second independent draw \(y'\). Cauchy bounds the square of the original success probability by the probability that \(c_i\mid(A(y-y'))_i\) for all \(i\). The probability that any prescribed \(a\) rows vanish is at most \(H^{-a}\), by fixing \(y'\) and the other components of \(y\) and solving an invertible \(a\)-minor. Each nonzero row value is at most \(e^{106L}\) in absolute value, by at most \(2k\) steps with \(\log q\le100L+1\), other tuple products \(\le e^{2L}\), and each column prime \(\le e^L\). Hence conditional on \(y,y'\), a nonzero row is divisible by its independently drawn control with probability \(O(L)/H\). Sum over exact zero sets. The success probability before squaring is bounded by \(((1+O(L))/H)^{r/2}\), overcoming the crude count even after recording the column, pairs and minor. Only partitions, coefficients independent of the selected column and a choice of rows and columns were needed to specify that minor.
+
+Third, consider \(S_1>L^{1/4}\) and \(\Delta G\ne0\). Formally expand \(G\) as a product of \(1-I\) over all forbidden-word witness tests at all main departures. At least one subfamily has nonzero mixed difference. It uses every singleton, since otherwise the difference in that coordinate vanishes. All its witnesses must be positive together in one choice of overwritten residues. A minimal subcover of the singletons in that subfamily has a private singleton in each witness and at least \(S_1/(sJ)\) members. Retain \(T=\lfloor L^{1/12}\rfloor\) members and designate a private singleton in each. Total length including the main word is at most \(2k+sT\le4L\). It remains to count this certificate without counting all initial subfamilies.
+
+In one minimal witness write the steps \(E_1,\ldots,E_m\). Call a tuple label \(x\) active if some contiguous step sum is divisible by a tuple prime \(c\) in the witness, but the contribution to this sum from steps carrying \(x\) is nonzero modulo \(c\). This gives a unit-coefficient constraint on \(x\) modulo \(c\). Every tuple label \(y\) is active or has nonzero contribution modulo an active label \(z\) to the prefix before some step carrying \(z\). To prove this, a prime entering only at the last step is active by the forbidden suffix, and at least one such prime \(z\) exists. For \(y\) appearing before the last step let \([a,b]\) be its range there, truncated at \(m-1\). If \(\sum_{a\le i\le b} E_i\ne0\bmod z\), the prefix before the last step works. Otherwise \(b>a\), since no earlier step contains \(z\). Reversing the segment \(a,\ldots,m\) gives a forbidden word controlled by \(z\) with suffix \(b,\ldots,a\), so minimality forces \(a=1\). A new label \(z'\) on step 2 contributes on \([2,b']\) for some \(2\le b'\le b\) to the sum on \([1,b]\). If this contribution were zero modulo \(z\), then \(b'>2\) and reversing \(2,\ldots,m\) would give a shorter forbidden word. Hence \(z'\) is active, and \(y\) contributes \(E_1\not\equiv0\bmod z'\) before step 2. This proves the assertion.
+
+Order the retained witnesses by attachment index \(a_j\) on the main word, resolving ties arbitrarily. If at least \(T/8\) witnesses have an active label absent from every earlier witness, choose one such variable per witness. Their internal constraints are triangular in this order. The same argument applies in reverse order. Otherwise more than \(3T/4\) witnesses have all active labels shared with both earlier and later witnesses. For each such witness its private singleton \(y_j\) is inactive. Use the active \(z_j\) and prefix just proved. If \(y_j\)'s main position is at least \(a_j\), compare the departure at that prefix with a departure using \(z_j\) in an earlier witness \(i\). The common residue draw forces their difference divisible by \(z_j\). This difference is the main sum on \([a_i,a_j)\) plus the difference of prefixes. Only the current prefix contributes \(y_j\), with unit coefficient. In increasing order of attachment, later chosen private labels are absent from these prefixes by privacy and absent from the main sum by their positions. No control is private. For main positions less than \(a_j\) use a later partner and order by decreasing attachment. The compared main segment begins at \(a_j\), giving the same exclusion. Take the larger class. Empty main segments cause no problem.
+
+This supplies at least \(\lfloor T/8\rfloor\) triangular constraints in all cases. Record the selected witnesses, variable and control slots, intervals, partner indices and ordering in the crude counting bound. A main tuple prime already has its reciprocal in (7). Every new tuple prime and every \(Q\) prime involved must satisfy a divisibility in the unmodified draw, as those coordinates are never overwritten. Thus one reciprocal per remaining label is available by independence. Taking the union bound over these numerical certificates and summing the constrained variables in reverse order gives at most
+\[
+ \exp(O(L\log^2 L))\big((1+L)/H\big)^{\lfloor T/8\rfloor}=o(1).
+\]
+The union bound uses existence of one such certificate. It does not pay for all mixed-difference subfamilies.
+
+
+\subsubsection*{\color{ink}Forest encoding and the main sum}
+
+For a nonzero contribution in (7) some choice of overwritten coordinates has \(G=1\), and \(R>0\). In that environment every step with only lit nonsingletons is positive. Call such steps perfect. At most \(S_1+U_0\) sites are imperfect. Split the two halves into maximal perfect stretches, and those into pieces of length \(s\) and last shorter pieces. The total number \(B\) of pieces is \(O(1+k/s+S_1+U_0)\).
+
+Within one piece a tuple prime cannot reappear after a gap. Otherwise choose the shortest such gap over columns, from occurrence \(i\) to occurrence \(i'\) of \(p\) with intervening absence. The substring from \(i\) through \(i'-1\) has all tuple occurrences contiguous by minimality of the gap. Positivity forces \(p\) to divide the sum from \(i+1\) through \(i'-1\), impossible for one step because \(p\nmid h\) and \(p\) is absent. Thus there is a forbidden word. Descending to a minimal one, possibly reversed, yields a positive witness at a main vertex, contrary to \(G=1\). Reversal preserves positivity and an arrival is also a tested departure by closure. In addition no nonempty subinterval of the piece has zero step sum. For length at least two its endpoint tuples must differ, by contiguity of occurrences and unequal adjacent tuples. A prime on the first step absent from the last would divide the suffix after the first, impossible for length two and forbidden otherwise. Single steps are nonzero.
+
+Fix a column. Select a maximal family of the earlier independent vector pairs. There are fewer than \(r\) pairs since the second negligible class was excluded. Quotient the real coordinate space by their span. Choose a basis of the quotient from the images of coordinate vectors, calling the associated labels kept. Fewer than \(2r\) labels are omitted. For each kept label \(z\), the projections of its lit departures lie on one affine line parallel to the image of \(e_z\). Indeed any projected difference independent of this image would extend the maximal family. The directions of distinct kept lines are independent.
+
+Compress each constant run in a piece into one movement along its direction. A kept run moves nontrivially in the quotient since its original step sum is nonzero, and its coordinate increment is that sum divided by the common prime. Cutting out all omitted runs leaves at most \((2r+1)B=O(L^{.92})\) kept segments and at most \(2rB\) omitted runs by contiguity. Construct a simple bipartite graph with one vertex for each kept line used in these segments and one for each distinct projected transition point between successive kept runs of a segment. At each transition place edges to both participating lines. Include also isolated used lines. A simple cycle gives a dependence between distinct directions by walking between two distinct transition points on each of its lines, with all coefficients nonzero. The graph is a forest. Each segment traces the unique simple path between its two endpoint lines, including the single-run case. Indeed a line–point–line backtrack would repeat a label across a run boundary, and a point–line–point backtrack would have zero displacement.
+
+This gives an encoding of the column partition that does not require the numerical coordinates or any of the \(q\) choices. Record in \(O(k)\) bits the perfect sites, piece and run boundaries and flags for omitted runs. For the latter record equalities using representative indices. An ordered rooted traversal with vertex types encodes the forest in \(O(k)\) bits since it has at most \(4k\) vertices. Give the two endpoint line indices for every kept segment, which recovers its entire sequence of labels. Each imperfect site points either to a perfect occurrence of its label, if any, or to its first imperfect representative. The total bit count is
+\[
+ O(k)+O((L^{.92}+S_1+U_0)\log(4k))=O(k).
+\]
+One can choose any valid encoding if there is more than one. Decoding determines all identifications, so over all columns the number of possible partitions, even after union over the auxiliary prime choices, is at most \(\exp(O(Jk))\) with an absolute implied constant.
+
+Fix such a pattern, the tuple primes, signs and designations. Bound \(|\Delta G|\) by \(2^{S_1}\), retain one reciprocal per tuple label in (7), and keep from \(R\) just the departure factors, bin condition and \(r_j\le K/L\) at departure. The product over departures has already absorbed the denominators by closure. We may now drop closure, block and copy constraints. In a fixed common environment of the \(Q\) residues the sum of possible next-step factors at any position satisfies
+\[
+ \sum_{q:(d,q)\in\mathcal B_j}
+ \frac{Lu(q)1_{q\mid n}}{w(n)}1_{r_j(n,d)\le K/L}\le K.
+\]
+Backward induction from terminal value one bounds the full sum over choices of the \(q_i\) by \(K^{2k}\). There are at most \(Jk+S_1/2\) distinct tuple labels, as every nonsingleton appears at least twice. The reciprocal sum over their choices is bounded by \((2W)^{Jk+L^{1/4}/2}\). Signs, external indices, patterns, lit choices and mixed differences all cost \(\exp(O(Jk))\) with absolute implied constants, and \((2W)^{L^{1/4}/2}\le e^k\) for sufficiently large \(L\) at fixed \(W\). The three negligible classes can be absorbed, proving (6).
+
+\subsection*{\color{ink}From the moment to directed sums}
+
+Let \(E\) be the orthogonal projection onto positions with \(e_P=1\) in both copies. For each \(B_d\), the absolute row sum weighted at each entry by \(\sqrt{w(n')/w(n)}\), where \(n\) is the row position and \(n'\) the column position, is at most \(K|a_d(n)|\). In either copy there is only one orientation per row, and both the \(q\)-indicator and \(a_d\) agree at the two ends. This uses the departure cut on that row. The level sets of \(|a_d|\) are invariant. On each level the symmetric quadratic form is bounded by the weighted row estimate by applying
+\[
+ 2|v_i v_j|\le |v_i|^2\sqrt{w(j)/w(i)}+
+                |v_j|^2\sqrt{w(i)/w(j)}.
+\]
+Consequently \(\|B_d\|\le K\) and
+\[
+ \sum_d\|B_dv\|^2\le K^2(8W)^J\|v\|^2\quad (Ev=v),
+\]
+since \(\sum_d|a_d(n)|^2\le\prod_i(\omega_{P_i}(n)+V_i)\le(8W)^J\) on retained sites by arithmetic–geometric mean.
+
+Put \(m=\max(K,K(8W)^{J/2},\rho(\mathcal H))\) where \(\rho\) denotes spectral radius. For \(|t|\le(2m)^{-1}\), the real symmetric matrix
+\[
+ P(t)=I-\sum_d tB_d(I+tB_d)^{-1}
+\]
+is positive definite. Indeed a kernel vector \(v\ne0\) would give \(z_d=(I+tB_d)^{-1}v\) satisfying \(t\mathcal H z=z\), contrary to the spectral radius bound. Positivity now follows from \(P(0)=I\) by continuity. Expanding to first order with remainder \(t^2\sum_d B_d^2(I+tB_d)^{-1}\), that remainder on \(Ev=v\) has quadratic form at most \(2t^2m^2\|v\|^2\). The two endpoints for \(t\) yield
+\[
+ \left\|E\left(\sum_d B_d\right)E\right\|\le3m.
+\]
+By (6), \(\rho(\mathcal H)^{2k}\le\|\mathcal H^k\|_{\rm HS}^2\), and Markov, outside a fraction \(e^{-2k}\) of product origins this norm is at most \(K(C_3\sqrt W)^J\) for an absolute \(C_3\). The exceptional fraction on integer origins tends to that of the product test, by periodicity of the entire matrix.
+
+Write \(N_j=\lfloor T_j\rfloor\). For each origin \(0\le t<N_j\) take the block \(t+1,\ldots,t+M\). Use a vector on copy 0 with coordinates \(e_P\sqrt w\,1_{\omega_Q\le400\log L}\overline{g_-}\), and another on copy 1 with coordinates \(e_P\sqrt w\,1_{\omega_Q\le400\log L}g_+\). The mean squared norm of each over the origins is at most \(MS+o_{U\to\infty}(1)\) by taking absolute values and applying periodicity to \(w\). Pair the first vector, conjugate-linearly, against the image of the second by \(\sum B_d\). Cauchy on the good blocks bounds the mean absolute form there by \(MSK(C_3\sqrt W)^J+o_{U\to\infty}(1)\). For every block, the absolute form is at most \(MK5^{400\log L}(8W)^J\) by the weighted row bound on retained sites. Dividing by \(LM\), the exceptional blocks cost \(O(e^{-L})+o_{U\to\infty}(1)\) at fixed \(W\).
+
+The two-copy construction counts only increasing edges in this pairing. Each term before averaging is \(L\) times the corresponding summand of \(T_j C_j^\circ\). For \(M\le n\le N_j\) the number of containing blocks is \(M-hqd\), since both endpoints must lie in the block. At most \(2M\) positions at the two ends have different counts, always at most \(M\). Each absolute row sum of the unnormalized \(T_j C_j^\circ\) is at most \(D_L=K5^{400\log L}(8W)^J/L\). Thus the normalized form averaged over these blocks differs from \(C_j^\circ\) by at most
+\[
+ O(D_L(he^{100L+1}/M+M/N_j+1/T_j))=O(e^{-L})+o_{U\to\infty}(1).
+\]
+We conclude that
+\[
+ \limsup_{U\to\infty}|C_j^\circ|\ll SK(C_3\sqrt W)^J/L+e^{-L}.
+\]
+
+\subsection*{\color{ink}Conclusion}
+
+Sum over \(O(L/\eta)\) bins, combine with (1), (2), (4), and divide by \(SV_*\), where \(V_*\ge W^J\). This gives
+\[
+ \limsup_{U\to\infty}|F(U)|
+ \ll_{h,B_0} \eta + 2^J\eta^{-1}L^{-1/20}
+ +2^J(K^{-1}+L^{-100}+e^{-2WJ})+e^{-L^{.9}}
+ + K\eta^{-1}(C_3/\sqrt W)^J .
+\]
+All growth in the graph count represented by \(C_3\) is absolute. Choose \(W\) large enough that \(e^5C_3/\sqrt W\le e^{-1}\). The last term is then at most \(e^{-J}\). Since \((1+\log2)\tau<1/20\), every other term also tends to zero. First \(U\), then the auxiliary scale \(L\) tends to infinity. This proves (B), completing the argument of Section 3. \(\square\)
+
+
+\section*{\color{ink}Source links}
+\small
+\begin{enumerate}
+\item \href{https://dms.umontreal.ca/~andrew/PDF/msrire.pdf}{Granville, Section 4.1, p. 295, equation (4.4)}
+\item \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n3-p06-p.pdf}{Matomäki and Radziwiłł, Corollary 1}
+\item \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n3-p06-p.pdf}{Matomäki and Radziwiłł, Theorem 1}
+\item \href{https://arxiv.org/pdf/1503.05121v3}{Matomäki, Radziwiłł and Tao, Theorem 1.7, corrected version 3}
+\item \href{https://raw.githubusercontent.com/openai/math/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf}{OpenAI, Part I, Sections 4–8}
+\item \href{https://github.com/StefanRinger/erdos-borwein-lambert-digits/blob/c71cbfc0124c4b0a50bb669d94f092af56ac11f6/paper/sections/two_point_estimate.tex}{Ringer, Appendix E, particularly Proposition E.2}
+\end{enumerate}
+\smallskip
+\textbf{Contributions and status.} lXiaoSel1 directed the project and authorized release. OpenAI models carried out mathematical derivations, literature checks, drafting and separate internal proof reviews. This preprint has not undergone external peer review or formal verification.
+\end{document}
