@@ -6,7 +6,7 @@
 
 [Statement](Challenge.lean) · [Lean proof](Granville.lean) · [Axiom checks](AuditGranville.lean) · [Reproduction](REPRODUCTION.md) · [48 source commits](SOURCES.md) · [Paper DOI](https://doi.org/10.5281/zenodo.25123063)
 
-**Linux reproduction passed · Linux 复现通过** — [34e7806](https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/34e7806aeea47d297b0eea42e28fd0ef308cdfd8) · [Build record](verification/run.txt) · [Main audit](verification/AuditGranville.txt). All 13 audited declarations use only `propext`, `Classical.choice` and `Quot.sound`. 三项主结论及其关键输入均通过公理检查，未检出 `sorryAx`。
+**[Linux reproduction passed · Linux 复现报告](https://github.com/Goldbach-Proofs/granville-smooth-intervals/discussions/2)** — [34e7806](https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/34e7806aeea47d297b0eea42e28fd0ef308cdfd8) · [Build record](verification/run.txt) · [Main audit](verification/AuditGranville.txt). All 13 audited declarations use only `propext`, `Classical.choice` and `Quot.sound`. 三项主结论及其关键输入均通过公理检查，未检出 `sorryAx`。
 
 ## When the proof entered the record · 成果时间线
 
@@ -36,6 +36,8 @@ All dates below are in 2026. Git times are committer times. GitHub PR times, des
 | Source build finished · 社区模块和 GRH 源码构建完成 | 12-13 12:02:34 | 12-13 20:02:34 | [Build log](verification/build.log.gz) |
 | Pinned checkout built · 固定提交构建通过 | 12-13 12:03:20 | 12-13 20:03:20 | [Final build](verification/final.log.gz) |
 | **Three audits passed · 三组审计完成** | **12-13 12:03:36** | **12-13 20:03:36** | [Run record](verification/run.txt) · [13 checks](REPRODUCTION.md) |
+| Integration merged · 本仓主分支合入 | 12-13 12:04:57 | 12-13 20:04:57 | [PR #1](https://github.com/Goldbach-Proofs/granville-smooth-intervals/pull/1) · [ed9ba09](https://github.com/Goldbach-Proofs/granville-smooth-intervals/commit/ed9ba090c70760abe8fc783ae7e1e47f7c10ef83) |
+| Reproduction report published · 复现报告发布 | 12-13 12:05:31 | 12-13 20:05:31 | [Discussion #2](https://github.com/Goldbach-Proofs/granville-smooth-intervals/discussions/2) |
 
 [submit]: https://www.goldbach.tech/api/v1/submissions/sub_19aceed89643926f3ea7df5d4cc1571b
 [task]: https://www.goldbach.tech/api/v1/tasks/L-goldbach-granville-uniform-logarithmically-shortened-smooth-interval-count
