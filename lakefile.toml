@@ -32,3 +32,6 @@ relaxedAutoImplicit = false
 maxSynthPendingDepth = 3
 pp.unicode.fun = true
 maxHeartbeats = 4000000
+
+[[lean_lib]]
+name = "Challenge"
