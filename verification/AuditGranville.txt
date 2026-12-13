@@ -1,0 +1,70 @@
+def Granville.Challenge : Prop :=
+∀ (α : ℝ),
+  0 < α → ∃ X, 1 ≤ X ∧ ∀ (x : ℝ), X ≤ x → ∃ n, x < ↑n ∧ ↑n ≤ x + √x ∧ ∀ (p : ℕ), Nat.Prime p → p ∣ n → ↑p ≤ x ^ α
+Granville.challenge : Granville.Challenge
+Granville.fixedWindow (α c ε : ℝ) (ha : 0 < α) (hc : 0 < c) (he : 0 < ε) :
+  ∃ B X, 0 < B ∧ 2 ≤ X ∧ ∀ (x : ℝ), X ≤ x → B * √x / Real.log x ^ (Real.log 2 + ε) ≤ ↑(Granville.count α x c)
+Granville.uniform :
+  ∃ δ,
+    0 < δ ∧
+      ∀ (α ε : ℝ),
+        0 < α →
+          0 < ε →
+            ∃ b X,
+              0 < b ∧
+                2 ≤ X ∧
+                  ∀ (x c : ℝ),
+                    X ≤ x →
+                      Real.log x ^ (-δ) ≤ c →
+                        c ≤ 1 → b * c * √x / Real.log x ^ (Real.log 2 + ε) ≤ ↑(Granville.count α x c)
+Conjectures.Goldbach.GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount :
+  ∃ δ,
+    0 < δ ∧
+      ∀ (α ε : ℝ),
+        0 < α →
+          0 < ε →
+            ∃ b x₀,
+              0 < b ∧
+                2 ≤ x₀ ∧
+                  ∀ (x c : ℝ),
+                    x₀ ≤ x →
+                      Real.log x ^ (-δ) ≤ c →
+                        c ≤ 1 →
+                          b * c * √x / Real.log x ^ (Real.log 2 + ε) ≤
+                            ↑{n ∈ Finset.Icc (⌊x⌋₊ + 1) ⌊x + c * √x⌋₊ | n ∈ (⌊x ^ α⌋₊ + 1).smoothNumbers}.card
+Conjectures.Goldbach.GranvilleUniformHighTwistSmoothPairPrefixDecay :
+  ∃ A ζ,
+    2 ≤ A ∧
+      0 < ζ ∧
+        ∀ (θ : ℝ) (h : ℕ),
+          0 < θ →
+            θ < 1 →
+              0 < h →
+                ∃ C N₀,
+                  0 < C ∧
+                    2 ≤ N₀ ∧
+                      ∀ (N Y T : ℝ) (u v : Bool),
+                        N₀ ≤ N →
+                          N ≤ Y →
+                            Y ≤ N * Real.log N ^ (1 / A) →
+                              N ^ (11 / 10) ≤ |T| →
+                                |T| ≤ N ^ 3 →
+                                  have s := fun b n =>
+                                    if b = true then if n ∈ (⌊N ^ θ⌋₊ + 1).smoothNumbers then 1 else 0 else 1;
+                                  ‖∑ n ∈ Finset.Icc 1 ⌊Y⌋₊,
+                                        s u n * s v (n + h) *
+                                          Complex.exp (↑(T * Real.log (↑(n + h) / ↑n)) * Complex.I)‖ ≤
+                                    C * Y / (Real.log N ^ (1 / A)) ^ ζ
+LFunction_eq_zero_re : DirichletLZerosOnLine
+New.grh : DirichletLNonvanishingRightOfHalf
+'Granville.challenge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.fixedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Goldbach.GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Conjectures.Goldbach.GranvilleUniformHighTwistSmoothPairPrefixDecay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.grh' depends on axioms: [propext, Classical.choice, Quot.sound]

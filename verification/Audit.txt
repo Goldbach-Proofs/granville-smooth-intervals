@@ -1,0 +1,5 @@
+'Conjectures.Goldbach.DeBruijn1951DickmanSmoothAsymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Erdos.EpsMrtShortExponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Erdos.EpsOai007WitnessCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Erdos.EpsOai007RandomPrimeRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Conjectures.Erdos.EpsOai007ForestCoding' depends on axioms: [propext, Classical.choice, Quot.sound]

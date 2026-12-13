@@ -1,0 +1,1 @@
+'Conjectures.Erdos.EpsMrtL2ShortVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
