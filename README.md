@@ -1,8 +1,16 @@
-# Granville’s Challenge Problem 2000 · Lean 4
+# Granville 短区间光滑数猜想的 Lean 4 证明
 
-**Every sufficiently large interval $(x,x+\sqrt{x}]$ contains an $x^\alpha$-smooth integer, for every fixed real $\alpha>0$.** The proof in [Granville.lean](Granville.lean#L45) deduces [Granville’s equation (4.4), §4.1, p. 295](https://dms.umontreal.ca/~andrew/PDF/msrire.pdf#page=29) from a count that holds even when the interval shrinks by a power of $\log x$. The high-twist estimate uses a [vendored Lean proof of Dirichlet GRH](Migrated/lsernau/grh-lean/grh_show_term/src/Main.lean). There is no GRH premise in the final statement.
+**我们用 Lean 4 证明了 Andrew Granville 提出的短区间光滑数猜想**，即他在综述中列为 [Challenge Problem 2000 的问题（第 295 页，公式 4.4）](https://dms.umontreal.ca/~andrew/PDF/msrire.pdf#page=29)。
 
-**对每个固定实数 $\alpha>0$ 和所有充分大的实数 $x$，区间 $(x,x+\sqrt{x}]$ 都含有一个正整数，其每个素因子都不超过 $x^\alpha$。** [原题的 Lean 证明](Granville.lean#L45) 来自更强的一致计数下界，区间长度还可以缩短一个对数幂因子。高扭曲估计调用随仓库提供的 Dirichlet GRH 证明，最终定理没有外加 GRH 假设。
+**原题问的是**，无论把正数 $\alpha$ 固定得多小，当 $x$ 足够大时，每个区间 $(x,x+\sqrt{x}]$ 里是否都能找到一个正整数，使它的所有素因子都不超过 $x^\alpha$？这样的整数称为 $x^\alpha$-光滑数。
+
+**答案是肯定的。** 我们还证明，存在一个与 $\alpha$ 无关的常数 $\delta>0$，即使把区间长度从 $\sqrt{x}$ 缩短到 $\sqrt{x}/(\log x)^\delta$，结论仍然成立，并且可以给出区间内光滑数的[数量下界](Granville.lean#L14)。
+
+## A Lean 4 proof of Granville's conjecture on smooth numbers in short intervals
+
+**We proved [Granville's Challenge Problem 2000, equation (4.4)](https://dms.umontreal.ca/~andrew/PDF/msrire.pdf#page=29) in Lean 4.** For every fixed $\alpha>0$ and all sufficiently large real $x$, the interval $(x,x+\sqrt{x}]$ contains a positive integer whose prime factors are all at most $x^\alpha$. We also prove a quantitative lower bound that holds even for intervals of length $\sqrt{x}/(\log x)^\delta$, with one $\delta>0$ valid for every $\alpha$.
+
+[原题证明](Granville.lean#L45)使用仓库收录的 [Dirichlet GRH 形式化证明](Migrated/lsernau/grh-lean/grh_show_term/src/Main.lean)，最终定理无需另加 GRH 假设。The proof uses the included Lean proof of Dirichlet GRH. The final theorem has no GRH premise.
 
 [Statement](Challenge.lean) · [Lean proof](Granville.lean) · [Axiom checks](AuditGranville.lean) · [Reproduction](REPRODUCTION.md) · [48 source commits](SOURCES.md) · [Paper DOI](https://doi.org/10.5281/zenodo.25123063)
 
