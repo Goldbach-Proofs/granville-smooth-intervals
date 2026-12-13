@@ -6,6 +6,14 @@ authors:
   - name: "lXiaoSel1"
     website: "https://github.com/lXiaoSel1"
 repository-code: "https://github.com/Goldbach-Proofs/granville-smooth-intervals"
-version: "1.0.0"
-date-released: 2026-12-12
-abstract: "Proposed proof and counting supplement with independently contributed Lean inputs. The formalization of the main result remains open."
+abstract: "Lean 4 proof of Granville’s Challenge Problem 2000 (4.4) via a uniform count in logarithmically shortened intervals, with a vendored proof of Dirichlet GRH."
+references:
+  - type: preprint
+    title: "Smooth integers in every interval of square-root length"
+    authors:
+      - family-names: Tang
+        given-names: Xuan
+      - family-names: Zhang
+        given-names: Hanxiao
+    doi: "10.5281/zenodo.25123063"
+    year: 2026

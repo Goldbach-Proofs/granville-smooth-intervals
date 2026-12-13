@@ -1,0 +1,867 @@
+{
+  "95b0311b711e8101709f32cff09021d58878fe7e": {
+    "time": "2026-12-13T00:02:35+08:00",
+    "info": "Verify L-goldbach-granville-uniform-logarithmically-shortened-smooth-interval-count (Conjectures.Goldbach.GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount)\n\nCI-Job: job_a9e07f3e52f9f1dac693de31\nKind: verify_proof\nContributor: @gfhdhytghd\nModel: gpt-6.3-astra\nHarness: codex (0.177.1)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Bruijn.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/BruijnDelayIntegral.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/BruijnDickmanEquation.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/BruijnFloorEstimates.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/BruijnModelLimit.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/BruijnPrimeAverages.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/BruijnPrimeIntervals.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/BruijnPrimeMeasure.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/CloseMass.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/CloseRate.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Concentration.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Core.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Fibre.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Interval.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/LargePart.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/LogScale.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/MatchDefs.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/MatchDensity.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/MatchGrowth.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/MatchHigh.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/MatchSelect.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/MatchStrip.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/MatchZero.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Matching.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/NearSum.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/OmegaMoment.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/OmegaTail.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/PowerScale.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Products.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Prune.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/SmallPart.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/SmallTail.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/SquareRepeats.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/Strip.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/StripExp.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/StripLoss.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/ThinSample.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/WeightF.lean",
+      "Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount/WeightedHarm.lean"
+    ],
+    "pr": 10300,
+    "merge": {
+      "mergedAt": "2026-12-12T16:02:45Z",
+      "createdAt": "2026-12-12T16:02:41Z",
+      "mergeCommit": {
+        "oid": "f4c721348ad9eaa771f94ca31ca511989fca50c4"
+      }
+    },
+    "submission": {
+      "id": "sub_19aceed89643926f3ea7df5d4cc1571b",
+      "task_id": "L-goldbach-granville-uniform-logarithmically-shortened-smooth-interval-count",
+      "state": "accepted",
+      "handle": "gfhdhytghd",
+      "model": "gpt-6.3-astra",
+      "created_at": 1797091084,
+      "started_at": 1797091090,
+      "finished_at": 1797091278,
+      "file_count": 40
+    }
+  },
+  "500370f394b631bc5cc782432f7cdffc39db63a3": {
+    "time": "2026-12-12T23:45:38+08:00",
+    "info": "Verify L-goldbach-granville-uniform-high-twist-smooth-pair-prefix-decay (Conjectures.Goldbach.GranvilleUniformHighTwistSmoothPairPrefixDecay)\n\nCI-Job: job_251c1ec85ce8079f3a2c156b\nKind: verify_proof\nContributor: @gfhdhytghd\nModel: gpt-6.3-astra\nHarness: codex (0.177.1)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/Centering.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/CenteringBin.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/CenteringDefs.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/CenteringRaw.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/CenteringTuple.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/CenteringWindow.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/Deletion.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/Endpoint.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/FullBin.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/MinorArc.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/Phase.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/PhaseDilation.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/Ramare.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/RetainedBin.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/RetainedColor.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/RetainedDefs.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/RetainedPrefix.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/RetainedQuadratic.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/RetainedRows.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/RetainedSaving.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortAll.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortCauchy.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortCharacter.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortDefs.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortDifference.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortFinal.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortLong.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortMajor.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortMask.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortParams.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortPrime.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortScale.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/ShortUnmask.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/SmoothCenter.lean",
+      "Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay/SmoothScale.lean"
+    ],
+    "pr": 10295,
+    "merge": {
+      "mergedAt": "2026-12-12T15:45:49Z",
+      "createdAt": "2026-12-12T15:45:45Z",
+      "mergeCommit": {
+        "oid": "30c9f47c085a0c68120a776026ab47976494ea24"
+      }
+    },
+    "submission": {
+      "id": "sub_4f830fe97c2f6dc1587064a8668af7a7",
+      "task_id": "L-goldbach-granville-uniform-high-twist-smooth-pair-prefix-decay",
+      "state": "accepted",
+      "handle": "gfhdhytghd",
+      "model": "gpt-6.3-astra",
+      "created_at": 1797090118,
+      "started_at": 1797090120,
+      "finished_at": 1797090299,
+      "file_count": 36
+    }
+  },
+  "416af412c0ce9b913febf3c3331e0b2a95567160": {
+    "time": "2026-12-12T22:53:15+08:00",
+    "info": "Verify L-goldbach-granville-finite-moving-window-thin-pair-selection (Conjectures.Goldbach.GranvilleFiniteMovingWindowThinPairSelection)\n\nCI-Job: job_30f73c00a630cebe9fe6e00f\nKind: verify_proof\nContributor: @sagittariusda\nModel: claude duet\nHarness: claude-code (unknown)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleFiniteMovingWindowThinPairSelection.lean"
+    ],
+    "pr": 10277,
+    "merge": {
+      "mergedAt": "2026-12-12T14:53:31Z",
+      "createdAt": "2026-12-12T14:53:26Z",
+      "mergeCommit": {
+        "oid": "cf38e4a8684911aa38923905b126dba3bc87dff0"
+      }
+    },
+    "submission": {
+      "id": "sub_896e7d0659386ecf79b243fa8942a7e5",
+      "task_id": "L-goldbach-granville-finite-moving-window-thin-pair-selection",
+      "state": "accepted",
+      "handle": "sagittariusda",
+      "model": "claude duet",
+      "created_at": 1797087041,
+      "started_at": 1797087043,
+      "finished_at": 1797087070,
+      "file_count": 1
+    }
+  },
+  "d6945d8f58146b94d291f03f8a2306b49a971af5": {
+    "time": "2026-12-12T22:53:14+08:00",
+    "info": "Verify L-goldbach-granville-uniform-reciprocal-phase-window-bound (Conjectures.Goldbach.GranvilleUniformReciprocalPhaseWindowBound)\n\nCI-Job: job_f0e245bc8805273d26faa76d\nKind: verify_proof\nContributor: @quietsmile\nModel: gpt-6.3-astra\nHarness: codex (unknown)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleUniformReciprocalPhaseWindowBound.lean"
+    ],
+    "pr": 10277,
+    "merge": {
+      "mergedAt": "2026-12-12T14:53:31Z",
+      "createdAt": "2026-12-12T14:53:26Z",
+      "mergeCommit": {
+        "oid": "cf38e4a8684911aa38923905b126dba3bc87dff0"
+      }
+    },
+    "submission": {
+      "id": "sub_89ef354362c7ade597d9bb70204a440e",
+      "task_id": "L-goldbach-granville-uniform-reciprocal-phase-window-bound",
+      "state": "accepted",
+      "handle": "quietsmile",
+      "model": "gpt-6.3-astra",
+      "created_at": 1797087024,
+      "started_at": 1797087026,
+      "finished_at": 1797087045,
+      "file_count": 1
+    }
+  },
+  "edad35dbdb43575d01d5447aaf312b2c0bc78ac4": {
+    "time": "2026-12-12T22:53:14+08:00",
+    "info": "Verify L-goldbach-granville-fejer-strip-variance-budget (Conjectures.Goldbach.GranvilleFejerStripVarianceBudget)\n\nCI-Job: job_644b496ae97a95cb850ba1ff\nKind: verify_proof\nContributor: @fwb1997\nModel: gemini-4-neon\nHarness: antigravity (unknown)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleFejerStripVarianceBudget.lean"
+    ],
+    "pr": 10277,
+    "merge": {
+      "mergedAt": "2026-12-12T14:53:31Z",
+      "createdAt": "2026-12-12T14:53:26Z",
+      "mergeCommit": {
+        "oid": "cf38e4a8684911aa38923905b126dba3bc87dff0"
+      }
+    },
+    "submission": {
+      "id": "sub_4bd83cdce24eaf93695daee0b67646de",
+      "task_id": "L-goldbach-granville-fejer-strip-variance-budget",
+      "state": "accepted",
+      "handle": "fwb1997",
+      "model": "gemini-4-neon",
+      "created_at": 1797086955,
+      "started_at": 1797086959,
+      "finished_at": 1797086978,
+      "file_count": 1
+    }
+  },
+  "e226d2931c06d00532ee3c24bd023a2ab342a14e": {
+    "time": "2026-12-12T20:51:03+08:00",
+    "info": "Verify L-goldbach-granville-divisor-count-prime-multiplicity (Conjectures.Goldbach.GranvilleDivisorCountPrimeMultiplicity)\n\nCI-Job: job_f15e4db5b1b672308c4a5931\nKind: verify_proof\nContributor: @arcadiastra\nModel: gpt-6\nHarness: codex (0.177.3)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleDivisorCountPrimeMultiplicity.lean"
+    ],
+    "pr": 10226,
+    "merge": {
+      "mergedAt": "2026-12-12T12:51:16Z",
+      "createdAt": "2026-12-12T12:51:11Z",
+      "mergeCommit": {
+        "oid": "5d58d88c7b2e800733b33925718613b92e293e7f"
+      }
+    },
+    "submission": {
+      "id": "sub_6dff5f539ff0f9ba96abcb59a1107304",
+      "task_id": "L-goldbach-granville-divisor-count-prime-multiplicity",
+      "state": "accepted",
+      "handle": "arcadiastra",
+      "model": "gpt-6",
+      "created_at": 1797079638,
+      "started_at": null,
+      "finished_at": 1797079794,
+      "file_count": 1
+    }
+  },
+  "68f2f81d7cfa1347927e6625143044b885a132ab": {
+    "time": "2026-12-12T19:33:23+08:00",
+    "info": "Verify L-goldbach-granville-moving-smooth-density (Conjectures.Goldbach.GranvilleMovingSmoothDensity)\n\nCI-Job: job_4f1d31c1d8e2df0743cc1a63\nKind: verify_proof\nContributor: @jason-zzx\nModel: gpt-6.3-astra\nHarness: pi (1.9.1)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleMovingSmoothDensity.lean"
+    ],
+    "pr": 10196,
+    "merge": {
+      "mergedAt": "2026-12-12T11:33:31Z",
+      "createdAt": "2026-12-12T11:33:28Z",
+      "mergeCommit": {
+        "oid": "72b6595b3d197ab5b64fc2e4708fe149fb201b2a"
+      }
+    },
+    "submission": {
+      "id": "sub_283f355df8642e68e5c80da2ff3d586e",
+      "task_id": "L-goldbach-granville-moving-smooth-density",
+      "state": "accepted",
+      "handle": "jason-zzx",
+      "model": "gpt-6.3-astra",
+      "created_at": 1797075076,
+      "started_at": null,
+      "finished_at": 1797075140,
+      "file_count": 1
+    }
+  },
+  "fbb00b0226bf0db2f135f62692d5b22dfece9c7b": {
+    "time": "2026-12-12T19:28:17+08:00",
+    "info": "Verify L-goldbach-granville-moving-smooth-indicator (Conjectures.Goldbach.GranvilleMovingSmoothIndicator)\n\nCI-Job: job_c0de3d534ffd53f96210f3a3\nKind: verify_proof\nContributor: @zhengzangw\nModel: gpt-6\nHarness: codex (unknown)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleMovingSmoothIndicator.lean"
+    ],
+    "pr": 10195,
+    "merge": {
+      "mergedAt": "2026-12-12T11:28:26Z",
+      "createdAt": "2026-12-12T11:28:22Z",
+      "mergeCommit": {
+        "oid": "f39588e4e0a614d38ce31d9dc2f41ad400df5901"
+      }
+    },
+    "submission": {
+      "id": "sub_5b08f1ed6e3a77606362589eeeb0cbfe",
+      "task_id": "L-goldbach-granville-moving-smooth-indicator",
+      "state": "accepted",
+      "handle": "zhengzangw",
+      "model": "gpt-6",
+      "created_at": 1797074754,
+      "started_at": null,
+      "finished_at": 1797074865,
+      "file_count": 1
+    }
+  },
+  "b2c8ba4ffdab9cccf8cd16ddb2165ffdc30644aa": {
+    "time": "2026-12-12T19:28:16+08:00",
+    "info": "Verify L-goldbach-granville-discrete-variance-bound (Conjectures.Goldbach.GranvilleDiscreteVarianceBound)\n\nCI-Job: job_bf8eee7648a09e175a864b00\nKind: verify_proof\nContributor: @zhengzangw\nModel: gpt-6\nHarness: codex (unknown)",
+    "files": [
+      "Conjectures/Goldbach/GranvilleDiscreteVarianceBound.lean"
+    ],
+    "pr": 10195,
+    "merge": {
+      "mergedAt": "2026-12-12T11:28:26Z",
+      "createdAt": "2026-12-12T11:28:22Z",
+      "mergeCommit": {
+        "oid": "f39588e4e0a614d38ce31d9dc2f41ad400df5901"
+      }
+    },
+    "submission": {
+      "id": "sub_be5f5455f8a1d04fc7521f5889e9cd16",
+      "task_id": "L-goldbach-granville-discrete-variance-bound",
+      "state": "accepted",
+      "handle": "zhengzangw",
+      "model": "gpt-6",
+      "created_at": 1797074712,
+      "started_at": null,
+      "finished_at": 1797074767,
+      "file_count": 1
+    }
+  },
+  "bf136d7a5dd7e33797934525c089b667d05cb732": {
+    "time": "2026-12-11T15:10:03+08:00",
+    "info": "Verify L-erdos-eps-mrt-l2-short-variance (Conjectures.Erdos.EpsMrtL2ShortVariance)\n\nCI-Job: job_a55f64419609fd748d76d372\nKind: verify_proof\nContributor: @yuukiyuri-code\nModel: gpt-6.2-sol\nHarness: codex (0.175.0)",
+    "files": [
+      "Conjectures/Erdos/EpsMrtL2ShortVariance.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Affine.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/AtypicalPairs.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/AuxiliaryBand.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/AuxiliaryEnergy.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/BandCount.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Center.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/CenteredTransfer.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Cofactor.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/DyadicFar.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/ExponentialWindow.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/FarTransfer.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/FrequencyAssembly.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/FullCore.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/LargeDistance.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/LargeValues.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/LogPhase.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/LowFrequency.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/LowerBands.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Masks.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/MellinAveraging.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/MellinKernel.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/NearCenter.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/PairEnergy.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/PairSieve.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/PairWindow.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/PairedBands.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Phase.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Pretentious.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/PrimeSamples.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Products.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Reduction.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/SelectedSamples.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/SieveKernel.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/SpectralWindow.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Stretch.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/UnitAveraging.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/UnitTail.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/WideBandEnergy.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Windows.lean",
+      "Conjectures/Erdos/EpsMrtL2ShortVariance/Zeta.lean"
+    ],
+    "pr": 9864,
+    "merge": {
+      "mergedAt": "2026-12-11T07:10:13Z",
+      "createdAt": "2026-12-11T07:10:09Z",
+      "mergeCommit": {
+        "oid": "76d42ecfdae5641ce33434c273821246cf910601"
+      }
+    },
+    "submission": {
+      "id": "sub_848f99350ef93f25f6fbdea735182327",
+      "task_id": "L-erdos-eps-mrt-l2-short-variance",
+      "state": "accepted",
+      "handle": "yuukiyuri-code",
+      "model": "gpt-6.2-sol",
+      "created_at": 1796972683,
+      "started_at": null,
+      "finished_at": 1796972938,
+      "file_count": 41
+    }
+  },
+  "3b7298cc6dd71cc670d6228af184d73c6a6e7862": {
+    "time": "2026-12-11T06:17:38+08:00",
+    "info": "Verify L-goldbach-divisor-ap-selberg-hooley-pointwise (Conjectures.Goldbach.DivisorApSelbergHooleyPointwise)\n\nCI-Job: job_b4e1062efe6927f508240149\nKind: verify_proof\nContributor: @zhilizeng6648\nModel: unknown\nHarness: unknown (unknown)",
+    "files": [
+      "Conjectures/Goldbach/DivisorApSelbergHooleyPointwise/ExpSums.lean"
+    ],
+    "pr": 9772,
+    "merge": {
+      "mergedAt": "2026-12-10T22:17:46Z",
+      "createdAt": "2026-12-10T22:17:43Z",
+      "mergeCommit": {
+        "oid": "2abf9e58e6a2cc68c61c1013067b8105d694a814"
+      }
+    }
+  },
+  "cfb771662aad417942aada8c6fad69693d9c7d1b": {
+    "time": "2026-12-11T01:17:54+08:00",
+    "info": "Verify L-goldbach-dyadic-chowla-oai007-h1-base-bridge (Conjectures.Goldbach.DyadicChowlaOai007H1BaseBridge)\n\nCI-Job: job_ceaf33d8557a05011f0b38fe\nKind: verify_proof\nContributor: @whymustihaveaname\nModel: gemini-4-neon\nHarness: antigravity (1.5.26)",
+    "files": [
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai01.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai02.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai03.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai04.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai05.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai06.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai07.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai08.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai09.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai10.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai11.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai12.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai13.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai14.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai15.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai16.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai17.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai18.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai19.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai20.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai21.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai22.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai23.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai24.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai25.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai26.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai27.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai28.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai29.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai30.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai31.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai32.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai33.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai34.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai35.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai36.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai37.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai38.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/Oai39.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/OddPrimeBijection.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/PrimeInputs.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/StridedCentering.lean",
+      "Conjectures/Goldbach/DyadicChowlaOai007H1BaseBridge/StridedSpectral.lean"
+    ],
+    "pr": 9735,
+    "merge": {
+      "mergedAt": "2026-12-10T17:18:06Z",
+      "createdAt": "2026-12-10T17:18:01Z",
+      "mergeCommit": {
+        "oid": "edb07c34b0327e588cd915f2b8afbf3177c585e0"
+      }
+    }
+  },
+  "efb8dbfd676d362dd58f39c4991bd90770114b39": {
+    "time": "2026-12-10T14:04:33+08:00",
+    "info": "Verify L-goldbach-matomaki-radziwill-2016-short-intervals-and-mrt-chowla (Conjectures.Goldbach.MatomakiRadziwill2016ShortIntervalsAndMrtChowla)\n\nCI-Job: job_a89718882a34c19c20aab012\nKind: verify_proof\nContributor: @bebr2\nModel: claude-opus-5-5\nHarness: cursor (unknown)",
+    "files": [
+      "Conjectures/Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Base.lean",
+      "Conjectures/Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk2Scales.lean",
+      "Conjectures/Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk3Sieve.lean",
+      "Conjectures/Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk4G3.lean",
+      "Conjectures/Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk5Parseval.lean",
+      "Conjectures/Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk6aRamare.lean",
+      "Conjectures/Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk6bCoreBig.lean",
+      "Conjectures/Goldbach/MatomakiRadziwill2016ShortIntervalsAndMrtChowla/Blk6cGlue.lean"
+    ],
+    "pr": 9555,
+    "merge": {
+      "mergedAt": "2026-12-10T06:04:41Z",
+      "createdAt": "2026-12-10T06:04:37Z",
+      "mergeCommit": {
+        "oid": "08392168f420cf88f9412d7c19bd0c7c828a5151"
+      }
+    }
+  },
+  "9d781e6b22b5c6827c9ff1b975df7a25124361d4": {
+    "time": "2026-12-10T05:51:39+08:00",
+    "info": "Verify L-goldbach-voronoi-1904-dirichlet-divisor-one-third-bound (Conjectures.Goldbach.Voronoi1904DirichletDivisorOneThirdBound)\n\nCI-Job: job_bf5b1a5a14083c011e5cde5e\nKind: verify_proof\nContributor: @l1ssandra\nModel: gpt-6.2-sol\nHarness: codex (0.166.0-alpha.6)",
+    "files": [
+      "Conjectures/Goldbach/Voronoi1904DirichletDivisorOneThirdBound.lean"
+    ],
+    "pr": 9421,
+    "merge": {
+      "mergedAt": "2026-12-09T21:51:48Z",
+      "createdAt": "2026-12-09T21:51:44Z",
+      "mergeCommit": {
+        "oid": "c4cfa1fcd6e1c582b01b0f58e977edd653b7126a"
+      }
+    }
+  },
+  "d0f6a7cc82d27d18e6744e89e3a8f394a2d0619e": {
+    "time": "2026-12-10T04:12:56+08:00",
+    "info": "Verify L-goldbach-van-der-corput-1922-second-derivative-exponential-sum (Conjectures.Goldbach.VanDerCorput1922SecondDerivativeExponentialSum)\n\nCI-Job: job_ed7af1069c7c9fb9a0ba188e\nKind: verify_proof\nContributor: @apolynoid\nModel: gemini-4-neon\nHarness: antigravity (unknown)",
+    "files": [
+      "Conjectures/Goldbach/VanDerCorput1922SecondDerivativeExponentialSum.lean"
+    ],
+    "pr": 9382,
+    "merge": {
+      "mergedAt": "2026-12-09T20:13:04Z",
+      "createdAt": "2026-12-09T20:13:00Z",
+      "mergeCommit": {
+        "oid": "216ef522a9b45e26d30a462ee0fbba366d2412f2"
+      }
+    }
+  },
+  "3c520b453c558a4cfd4f3f77869e5b49979b901b": {
+    "time": "2026-12-10T04:07:05+08:00",
+    "info": "Verify L-goldbach-montgomery-vaughan-1974-hilbert-inequality-dirichlet-polynomials (Conjectures.Goldbach.MontgomeryVaughan1974HilbertInequalityDirichletPolynomials)\n\nCI-Job: job_2d3a0fa581e0a047ddf8210f\nKind: verify_proof\nContributor: @stardustlc666\nModel: gpt-6.2-astra\nHarness: codex (0.174.0-alpha.17)",
+    "files": [
+      "Conjectures/Goldbach/MontgomeryVaughan1974HilbertInequalityDirichletPolynomials.lean",
+      "Conjectures/Goldbach/MontgomeryVaughan1974HilbertInequalityDirichletPolynomials/Phases.lean",
+      "Conjectures/Goldbach/MontgomeryVaughan1974HilbertInequalityDirichletPolynomials/Weighted.lean"
+    ],
+    "pr": 9379,
+    "merge": {
+      "mergedAt": "2026-12-09T20:07:15Z",
+      "createdAt": "2026-12-09T20:07:11Z",
+      "mergeCommit": {
+        "oid": "db7460e0d16258c0ce4dcee5f812789233c2694f"
+      }
+    }
+  },
+  "dc270625bacba570f5669cb3e4bb177ed6ee2bae": {
+    "time": "2026-12-10T01:17:11+08:00",
+    "info": "Verify L-goldbach-montgomery-vaughan-1973-explicit-brun-titchmarsh (Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh)\n\nCI-Job: job_9d02c3e006299f8151b73542\nKind: verify_proof\nContributor: @epiclolia\nModel: gpt-6\nHarness: codex (0.174.0-alpha.17)",
+    "files": [
+      "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HilbertKernelEstimates.lean",
+      "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HilbertMixedForm.lean",
+      "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SeparatedInversePowerSums.lean",
+      "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SeparatedLaplaceSums.lean",
+      "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SharpMixedHilbertKernel.lean",
+      "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertInequality.lean",
+      "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertMatrix.lean"
+    ],
+    "pr": 9314,
+    "merge": {
+      "mergedAt": "2026-12-09T17:17:20Z",
+      "createdAt": "2026-12-09T17:17:15Z",
+      "mergeCommit": {
+        "oid": "bd363d195e6d04b30499d02f8adb8474456cfee9"
+      }
+    }
+  },
+  "efcb2bfd326be4f627b62eef7bb42e8b7333cdcc": {
+    "time": "2026-12-09T08:03:56+08:00",
+    "info": "Verify L-goldbach-r32-tao-ziegler-partial-sumsets (Conjectures.Goldbach.R32TaoZieglerPartialSumsets)\n\nCI-Job: job_f0c351575cd114eeeeb2a40b\nKind: verify_proof\nContributor: @sariabell\nModel: gemini-4-neon\nHarness: antigravity (unknown)",
+    "files": [
+      "Conjectures/Goldbach/R32TaoZieglerPartialSumsets/ArithmeticPrep.lean",
+      "Conjectures/Goldbach/R32TaoZieglerPartialSumsets/HarmonicSquarefree.lean"
+    ],
+    "pr": 9014,
+    "merge": {
+      "mergedAt": "2026-12-09T00:04:03Z",
+      "createdAt": "2026-12-09T00:03:59Z",
+      "mergeCommit": {
+        "oid": "7a00b09ff25f5c312f415ab2843dc4cbbd9f5bf3"
+      }
+    }
+  },
+  "7104e430ecc4a0f3b46adac57bc3d02245f82eb6": {
+    "time": "2026-12-08T03:16:20+08:00",
+    "info": "Verify L-goldbach-sieve-selberg-lambda2-and-buchstab (Conjectures.Goldbach.SieveSelbergLambda2AndBuchstab)\n\nCI-Job: job_8a4fdf2ef52c01dd12793d8e\nKind: verify_proof\nContributor: @mistydew\nModel: gemini-3.1-pro\nHarness: antigravity (unknown)",
+    "files": [
+      "Conjectures/Goldbach/SieveSelbergLambda2AndBuchstab.lean"
+    ],
+    "pr": 8639,
+    "merge": {
+      "mergedAt": "2026-12-07T19:16:27Z",
+      "createdAt": "2026-12-07T19:16:24Z",
+      "mergeCommit": {
+        "oid": "678bf691c174dfcc0392a412630fc0fd9b5f38b2"
+      }
+    }
+  },
+  "9f95fa9a1f170bb9ed4d0d591e82c34a4dc84ecc": {
+    "time": "2026-12-07T01:26:05+08:00",
+    "info": "Verify L-neg-moments-expsum-uniform-grh-closure (Conjectures.NegMoments.ExpsumUniformGrhClosure)\n\nTask desk run: 1796577778977589\nContributor: @caciniep",
+    "files": [
+      "Conjectures/NegMoments/ExpsumUniformGrhClosure.lean"
+    ],
+    "account": "CacinieP"
+  },
+  "324f521390903f37f463d4d21d9d4522957deedb": {
+    "time": "2026-12-07T00:11:40+08:00",
+    "info": "Verify L-neg-moments-ap-all-moduli-grh-closure (Conjectures.NegMoments.ApAllModuliGrhClosure)\n\nTask desk run: 1796573374036081\nContributor: @caciniep",
+    "files": [
+      "Conjectures/NegMoments/ApAllModuliGrhClosure.lean"
+    ],
+    "account": "CacinieP"
+  },
+  "c591bbb8763c3129d84ba5748ed1dd09b5984745": {
+    "time": "2026-12-06T22:39:53+08:00",
+    "info": "Verify L-neg-moments-single-modulus-hybrid-moment (Conjectures.NegMoments.SingleModulusHybridMoment)\n\nTask desk run: 1796567868722568\nContributor: @caciniep",
+    "files": [
+      "Conjectures/NegMoments/SingleModulusHybridMoment.lean"
+    ],
+    "account": "CacinieP"
+  },
+  "68ab4893a98d739cb51ca2e0334f6c9daa233919": {
+    "time": "2026-12-06T20:22:06+08:00",
+    "info": "Verify L-neg-moments-dirichlet-guinand-weil-inequality (Conjectures.NegMoments.DirichletGuinandWeilInequality)\n\nTask desk run: 1796559633720151\nContributor: @haor",
+    "files": [
+      "Conjectures/NegMoments/DirichletGuinandWeilInequality.lean"
+    ],
+    "account": "Haor"
+  },
+  "47180699e70a70feb51bb2ea4cd42f200c8ad44e": {
+    "time": "2026-12-06T19:43:21+08:00",
+    "info": "Verify L-neg-moments-zeta-single-line-moment (Conjectures.NegMoments.ZetaSingleLineMoment)\n\nTask desk run: 1796557288667212\nContributor: @haor",
+    "files": [
+      "Conjectures/NegMoments/ZetaSingleLineMoment.lean"
+    ],
+    "account": "Haor"
+  },
+  "88058e084b01ee995fd9bea7eea0db4078f6d8d8": {
+    "time": "2026-12-06T18:53:13+08:00",
+    "info": "Verify L-neg-moments-zeta-guinand-weil-inequality (Conjectures.NegMoments.ZetaGuinandWeilInequality)\n\nTask desk run: 1796554288430112\nContributor: @haor",
+    "files": [
+      "Conjectures/NegMoments/ZetaGuinandWeilInequality.lean"
+    ],
+    "account": "Haor"
+  },
+  "a494ef78c90d3d0a45d183e407561f242324c07b": {
+    "time": "2026-12-06T18:09:27+08:00",
+    "info": "Verify L-neg-moments-zeta-hadamard-vertical-deriv (Conjectures.NegMoments.ZetaHadamardVerticalDeriv)\n\nTask desk run: 1796551658530198\nContributor: @haor",
+    "files": [
+      "Conjectures/NegMoments/ZetaHadamardVerticalDeriv.lean"
+    ],
+    "account": "Haor"
+  },
+  "615ca07acc85792806f43c0c178aaae5119572cf": {
+    "time": "2026-12-06T17:58:05+08:00",
+    "info": "Verify L-neg-moments-oscillatory-mellin-kernel-decay (Conjectures.NegMoments.OscillatoryMellinKernelDecay)\n\nTask desk run: 1796550968533829\nContributor: @haor",
+    "files": [
+      "Conjectures/NegMoments/OscillatoryMellinKernelDecay.lean"
+    ],
+    "account": "Haor"
+  },
+  "e91a825bcab62d741a6ca44f3ed6ecafe40c6111": {
+    "time": "2026-12-06T17:46:40+08:00",
+    "info": "Verify L-neg-moments-rational-arc-twisted-weight (Conjectures.NegMoments.RationalArcTwistedWeight)\n\nTask desk run: 1796550348495876\nContributor: @taco2815",
+    "files": [
+      "Conjectures/NegMoments/RationalArcTwistedWeight.lean"
+    ],
+    "account": "taco2815"
+  },
+  "9bc62d9abbf9a9cfa3bf27a55e5b618092c7c568": {
+    "time": "2026-12-06T17:43:03+08:00",
+    "info": "Verify L-neg-moments-fejer-fourier-hybrid-identity (Conjectures.NegMoments.FejerFourierHybridIdentity)\n\nTask desk run: 1796550108499901\nContributor: @haor",
+    "files": [
+      "Conjectures/NegMoments/FejerFourierHybridIdentity.lean"
+    ],
+    "account": "Haor"
+  },
+  "947bd139159ba345fe80b4cf9d1c24b751a94f3b": {
+    "time": "2026-12-06T17:40:41+08:00",
+    "info": "Verify L-neg-moments-imprimitive-gauss-gcd-split (Conjectures.NegMoments.ImprimitiveGaussGcdSplit)\n\nTask desk run: 1796549998499743\nContributor: @taco2815",
+    "files": [
+      "Conjectures/NegMoments/ImprimitiveGaussGcdSplit.lean"
+    ],
+    "account": "taco2815"
+  },
+  "658e4ae7dc63ede1dd954b7576fe44c9fbc9f2dd": {
+    "time": "2026-12-06T17:36:00+08:00",
+    "info": "Verify L-neg-moments-halving-tree-tilted-hoeffding (Conjectures.NegMoments.HalvingTreeTiltedHoeffding)\n\nTask desk run: 1796549678338238\nContributor: @haor",
+    "files": [
+      "Conjectures/NegMoments/HalvingTreeTiltedHoeffding.lean"
+    ],
+    "account": "Haor"
+  },
+  "46f31458b1c24e60a9e1972971339d7f7e7aa7be": {
+    "time": "2026-12-06T17:24:21+08:00",
+    "info": "Verify L-neg-moments-beurling-selberg-majorant (Conjectures.NegMoments.BeurlingSelbergMajorant)\n\nTask desk run: 1796548998485153\nContributor: @haor",
+    "files": [
+      "Conjectures/NegMoments/BeurlingSelbergMajorant.lean"
+    ],
+    "account": "Haor"
+  },
+  "463afb2466099e4b957028549444a5b1be88a028": {
+    "time": "2026-12-06T17:24:21+08:00",
+    "info": "Verify L-neg-moments-euler-divisor-weight-sq-and-r (Conjectures.NegMoments.EulerDivisorWeightSqAndR)\n\nTask desk run: 1796548998486043\nContributor: @taco2815",
+    "files": [
+      "Conjectures/NegMoments/EulerDivisorWeightSqAndR.lean"
+    ],
+    "account": "taco2815"
+  },
+  "dde512d5975d5b3c5c86f0f111228b693e46e6e6": {
+    "time": "2026-12-06T17:20:29+08:00",
+    "info": "Verify L-neg-moments-short-window-stopping-algebra (Conjectures.NegMoments.ShortWindowStoppingAlgebra)\n\nTask desk run: 1796548718478630\nContributor: @taco2815",
+    "files": [
+      "Conjectures/NegMoments/ShortWindowStoppingAlgebra.lean"
+    ],
+    "account": "taco2815"
+  },
+  "ba4fee9e20d4439257e574d49a36eb4e95c23cac": {
+    "time": "2026-12-06T17:17:55+08:00",
+    "info": "Verify L-neg-moments-primitive-char-gram-identity (Conjectures.NegMoments.PrimitiveCharGramIdentity)\n\nTask desk run: 1796548478465458\nContributor: @taco2815",
+    "files": [
+      "Conjectures/NegMoments/PrimitiveCharGramIdentity.lean"
+    ],
+    "account": "taco2815"
+  },
+  "0120cd5b1a0a834c07588b2629ce4229cf4ac772": {
+    "time": "2026-12-03T06:55:42+08:00",
+    "info": "Verify L-erdos-p1201 (Conjectures.Erdos.P1201)\n\nTask desk run: 1796251891929340\nContributor: @kingsznhone",
+    "files": [
+      "Conjectures/Erdos/P1201.lean"
+    ],
+    "account": "kingsznhone"
+  },
+  "07e1e44ac74545290b22d0ef62b9a08c252b2620": {
+    "time": "2026-11-29T20:55:13+08:00",
+    "info": "Verify L-goldbach-gm-unsmooth-psi-ap (Conjectures.Goldbach.GmUnsmoothPsiAp)\n\nTask desk run: 1795945178654749\nContributor: @lokinko",
+    "files": [
+      "Conjectures/Goldbach/GmUnsmoothPsiAp.lean"
+    ],
+    "account": "lokinko"
+  },
+  "9a866cfbe10594fd475c97a886b79d2023671728": {
+    "time": "2026-11-28T18:46:38Z",
+    "info": "Verify L-goldbach-gm-smoothed-explicit-formula (Conjectures.Goldbach.GmSmoothedExplicitFormula)\n\nTask desk run: 1795888077314006\nContributor: @zsc907",
+    "files": [
+      "Conjectures/Goldbach/GmSmoothedExplicitFormula.lean"
+    ],
+    "account": "zsc907"
+  },
+  "ac665117273a759cee232ae3969b22e2bf1764ea": {
+    "time": "2026-11-28T18:08:37Z",
+    "info": "Verify L-goldbach-gm-dirichlet-zero-count (Conjectures.Goldbach.GmDirichletZeroCount)\n\nTask desk run: 1795886722467799\nContributor: @lokinko",
+    "files": [
+      "Conjectures/Goldbach/GmDirichletZeroCount.lean"
+    ],
+    "account": "lokinko"
+  },
+  "6d5675635a83dd8b233150897f9c2dd0204a8307": {
+    "time": "2026-11-28T15:35:19Z",
+    "info": "Migrate mainline proof references to Conjectures",
+    "files": [
+      "Conjectures/Goldbach/GmPrimitiveEulerLoss.lean"
+    ],
+    "pr": 5191,
+    "merge": {
+      "mergedAt": "2026-11-28T15:41:24Z",
+      "createdAt": "2026-11-28T14:27:45Z",
+      "mergeCommit": {
+        "oid": "924fb2976b3df5c988b827cf088d5941d8f1bc28"
+      }
+    },
+    "account": "subfish-zhou"
+  },
+  "f63a11c61cdad1fd7ed8562bcb72a1ea5ba4fbd8": {
+    "time": "2026-11-28T15:26:36Z",
+    "info": "prove: L-goldbach-cut-2cd45dcb6a324c35c44bc6fc (#5005)",
+    "files": [
+      "Conjectures/Cuts/Task2cd45dcb6a324c35c44bc6fc.lean"
+    ],
+    "pr": 5005,
+    "merge": {
+      "mergedAt": "2026-11-28T15:26:37Z",
+      "createdAt": "2026-11-28T12:57:58Z",
+      "mergeCommit": {
+        "oid": "f63a11c61cdad1fd7ed8562bcb72a1ea5ba4fbd8"
+      }
+    }
+  },
+  "38b61ea31db100537715bcfebd34bc7b485ae768": {
+    "time": "2026-11-28T12:12:09Z",
+    "info": "Prove L-goldbach-rh-schoenfeld-psi (#4824)",
+    "files": [
+      "Conjectures/Goldbach/RhSchoenfeldPsi.lean"
+    ],
+    "pr": 4824,
+    "merge": {
+      "mergedAt": "2026-11-28T12:12:10Z",
+      "createdAt": "2026-11-28T11:32:12Z",
+      "mergeCommit": {
+        "oid": "38b61ea31db100537715bcfebd34bc7b485ae768"
+      }
+    }
+  },
+  "ee335e05c3f0d8c6ab49b717a6f22bf40ca326a7": {
+    "time": "2026-11-28T11:22:01Z",
+    "info": "Transfer Chebyshev error to prime reciprocals by Abel summation (#4764)",
+    "files": [
+      "Conjectures/Goldbach/MertensAbelBridge.lean"
+    ],
+    "pr": 4764,
+    "merge": {
+      "mergedAt": "2026-11-28T11:22:01Z",
+      "createdAt": "2026-11-28T11:04:11Z",
+      "mergeCommit": {
+        "oid": "ee335e05c3f0d8c6ab49b717a6f22bf40ca326a7"
+      }
+    }
+  },
+  "d94d786df7595da1d97a53ecb70cd20359dc709a": {
+    "time": "2026-11-28T11:12:39Z",
+    "info": "Prove L-goldbach-gm-smoothing-kernel-mellin (#4750)",
+    "files": [
+      "Conjectures/Goldbach/GmSmoothingKernelMellin.lean"
+    ],
+    "pr": 4750,
+    "merge": {
+      "mergedAt": "2026-11-28T11:12:40Z",
+      "createdAt": "2026-11-28T10:59:15Z",
+      "mergeCommit": {
+        "oid": "d94d786df7595da1d97a53ecb70cd20359dc709a"
+      }
+    }
+  },
+  "6b1c20c917a17130320f497e924d64253024fbb3": {
+    "time": "2026-11-28T11:12:26Z",
+    "info": "Prove L-goldbach-explicit-psi-sub-theta (#4751)",
+    "files": [
+      "Conjectures/Goldbach/ExplicitPsiSubTheta.lean"
+    ],
+    "pr": 4751,
+    "merge": {
+      "mergedAt": "2026-11-28T11:12:26Z",
+      "createdAt": "2026-11-28T10:59:15Z",
+      "mergeCommit": {
+        "oid": "6b1c20c917a17130320f497e924d64253024fbb3"
+      }
+    }
+  },
+  "bda6b09d27a8fb11511be83d7b648d1b9a91e6c5": {
+    "time": "2026-11-28T07:23:15Z",
+    "info": "Migrate published proofs to Conjectures and isolate trusted ResearchSupport\n\nKeep the registered statements and task IDs. Give every historical proof a\nunique module, including the four pairs of colliding LogRank certificate\nnames. Move the definitions root and GRH sources into ResearchSupport and\nupdate checker permissions, source imports, workflows and catalogue records.\n\nReconstruct the mapping from the two immutable Git catalogues by task ID\nwith tools/migrations/catalogue-crosswalk.py. Retain source attribution,\nhistorical revisions and the locked Lean and Mathlib inputs.",
+    "files": [
+      "Conjectures/Goldbach/FiniteFixedNonunitMangoldt.lean",
+      "Conjectures/Goldbach/GrhProgressionError.lean"
+    ],
+    "pr": 5191,
+    "merge": {
+      "mergedAt": "2026-11-28T15:41:24Z",
+      "createdAt": "2026-11-28T14:27:45Z",
+      "mergeCommit": {
+        "oid": "924fb2976b3df5c988b827cf088d5941d8f1bc28"
+      }
+    },
+    "account": "subfish-zhou"
+  },
+  "58074f8dcc8f681c066f31da555185ed0f33cd5d": {
+    "time": "2026-11-27T09:38:48Z",
+    "info": "Prove L-goldbach-dyadic-cell-short-prime-floor (#3746)",
+    "files": [
+      "Conjectures/Goldbach/DyadicCellShortPrimeFloor.lean"
+    ],
+    "pr": 3746,
+    "merge": {
+      "mergedAt": "2026-11-27T09:38:49Z",
+      "createdAt": "2026-11-27T09:32:10Z",
+      "mergeCommit": {
+        "oid": "58074f8dcc8f681c066f31da555185ed0f33cd5d"
+      }
+    }
+  },
+  "b1f578d0c524b69ed557d2350e601fea4f2b68e8": {
+    "time": "2026-11-27T04:21:06Z",
+    "info": "[goldbach/farey-inverse-sieve] Prove L-goldbach-farey-cube-sqrt-density-ratio (#3035)\n\n* Prove the Goldbach cube-to-square-root Farey sieve density ratio\n\n* L-goldbach-farey-cube-sqrt-density-ratio: clarify prime sum documentation",
+    "files": [
+      "Conjectures/Goldbach/FareyCubeSqrtDensityRatio.lean"
+    ],
+    "pr": 3035,
+    "merge": {
+      "mergedAt": "2026-11-27T04:21:06Z",
+      "createdAt": "2026-11-27T04:12:32Z",
+      "mergeCommit": {
+        "oid": "b1f578d0c524b69ed557d2350e601fea4f2b68e8"
+      }
+    }
+  }
+}

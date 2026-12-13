@@ -4,7 +4,7 @@
 
 [lXiaoSel1](https://github.com/lXiaoSel1) selected the problem, directed the project and authorized publication. OpenAI models performed the literature searches, developed the arguments in the two manuscripts, drafted the text, conducted separate internal reviews and assembled this package. The manuscripts cite the mathematical sources, including OpenAI's divisor graph method, Stefan Ringer's adaptation and the Koukoulopoulos–Tao estimate used only for the counting supplement. These internal checks do not constitute external review.
 
-The local Lean work consists of the goal definition, the two import targets and their audit files. The original Goldbach contributors retain credit for the imported proofs. Inclusion does not imply endorsement of the preprint.
+The first edition supplied the goal definition and two import targets with audit files. The complete edition adds the [uniform theorem and its dependencies](SOURCES.md). Codex integrated the upstream sources and wrote the fixed-window and existence deductions in [Granville.lean](Granville.lean). The tables below document the original six-input edition. The original Goldbach contributors retain credit for the imported proofs. Inclusion does not imply endorsement of the preprint.
 
 ## Public proof entries
 
