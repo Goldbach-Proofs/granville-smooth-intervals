@@ -1,52 +1,98 @@
-# Smooth integers in every interval of square-root length
+# Granville’s Challenge Problem 2000 · Lean 4
 
-**lXiaoSel1** · 12 December 2026 · AI-assisted preprint, version 1
+**Every sufficiently large interval $(x,x+\sqrt{x}]$ contains an $x^\alpha$-smooth integer, for every fixed real $\alpha>0$.** The proof in [Granville.lean](Granville.lean#L45) deduces [Granville’s equation (4.4), §4.1, p. 295](https://dms.umontreal.ca/~andrew/PDF/msrire.pdf#page=29) from a count that holds even when the interval shrinks by a power of $\log x$. The high-twist estimate uses a [vendored Lean proof of Dirichlet GRH](Migrated/lsernau/grh-lean/grh_show_term/src/Main.lean). There is no GRH premise in the final statement.
 
-[Main paper (PDF)](paper/granville.pdf) · [Counting supplement (PDF)](paper/counting.pdf) · [Main source](paper/granville.tex) · [Supplement source](paper/counting.tex)
+**对每个固定实数 $\alpha>0$ 和所有充分大的实数 $x$，区间 $(x,x+\sqrt{x}]$ 都含有一个正整数，其每个素因子都不超过 $x^\alpha$。** [原题的 Lean 证明](Granville.lean#L45) 来自更强的一致计数下界，区间长度还可以缩短一个对数幂因子。高扭曲估计调用随仓库提供的 Dirichlet GRH 证明，最终定理没有外加 GRH 假设。
 
-This repository presents a proposed proof of [Andrew Granville's Challenge Problem 2000, §4.1, p. 295, equation (4.4)](https://dms.umontreal.ca/~andrew/PDF/msrire.pdf#page=29). The argument has undergone internal AI-assisted checks. External peer review and proof-assistant verification are outstanding.
+[Statement](Challenge.lean) · [Lean proof](Granville.lean) · [Axiom checks](AuditGranville.lean) · [Reproduction](REPRODUCTION.md) · [48 source commits](SOURCES.md) · [Paper DOI](https://doi.org/10.5281/zenodo.25123063)
 
-**中文导读**　主稿提出 Granville 短区间光滑数问题的一个证明，附稿给出计数下界。两稿均经内部复核，尚未经过外部同行评审。Lean 部分收录了社区已证明的六项输入。原题在仓库中只写成待证命题，完整形式化仍待完成。
+**Linux reproduction passed · Linux 复现通过** — [34e7806](https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/34e7806aeea47d297b0eea42e28fd0ef308cdfd8) · [Build record](verification/run.txt) · [Main audit](verification/AuditGranville.txt). All 13 audited declarations use only `propext`, `Classical.choice` and `Quot.sound`. 三项主结论及其关键输入均通过公理检查，未检出 `sorryAx`。
 
-[Lean inputs](#lean-inputs) · [Formalization plan](FORMALIZATION.md) · [Reproduction](REPRODUCTION.md) · [Contributors](ATTRIBUTION.md)
+## When the proof entered the record · 成果时间线
 
-## Statement
+**The first complete uniform count we located in the Goldbach mainline was accepted at 00:01:18 Beijing time on 13 December 2026.** [@gfhdhytghd](https://github.com/gfhdhytghd) submitted the 40-file proof using GPT-6.3-Astra and Codex. [PR #10300](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10300) merged it at 00:02:45. The explicit deduction of (4.4) in this repository came later.
 
-An integer is $y$-smooth if every prime factor is at most $y$. Let $\Psi(X,y)$ count the positive $y$-smooth integers at most $X$. The main paper claims that for every fixed real $\alpha>0$ and all sufficiently large real $x$,
+**我们在主仓查到的首个完整缩窗计数证明于北京时间 2026 年 12 月 13 日 00:01:18 通过平台验收，00:02:45 合入主分支。** 主仓定理已经蕴含原题。本仓随后把从计数下界到原题的推导也写成 Lean，并保留早期手稿及其署名。
 
-$$
-\Psi(x+\sqrt{x},x^\alpha)-\Psi(x,x^\alpha)>0.
-$$
+All dates below are in 2026. Git times are committer times. GitHub PR times, desk times and DOI registration times come from their respective services. 月日及时间按两地分别列出，跨日时以各列日期为准。
 
-The interval is open on the left and closed on the right. The cutoff $x^\alpha$ is the same in both terms.
+| Milestone · 事件 | UTC | 北京时间 UTC+8 | Evidence · 证据 |
+|---|---|---|---|
+| Manuscript and counting supplement · 手稿及计数附稿 | 12-12 10:08:45 | 12-12 18:08:45 | [54ee66a](https://github.com/Goldbach-Proofs/granville-smooth-intervals/commit/54ee66a4eac984bef7ac5a73679c932d33daf6a9) |
+| Six supporting inputs · 六项先导证明 | 12-12 10:32:17 | 12-12 18:32:17 | [2ddb40e](https://github.com/Goldbach-Proofs/granville-smooth-intervals/commit/2ddb40ee5b7756eb9108bd92e940d1b3c9c5531a) |
+| Organization repository created · 组织仓库创建 | 12-12 10:34:14 | 12-12 18:34:14 | [GitHub created_at](https://api.github.com/repos/Goldbach-Proofs/granville-smooth-intervals) |
+| Paper v1 DOI registered · 论文 DOI 注册 | 12-12 13:27:26 | 12-12 21:27:26 | [DataCite](https://api.datacite.org/dois/10.5281/zenodo.25123063) · [Zenodo paper](https://zenodo.org/records/25123063) |
+| Strip variance, reciprocal phase and pair selection merged · 窄条方差、倒数相位与配对 | 12-12 14:53:31 | 12-12 22:53:31 | [#10277](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10277) · [three commits](SOURCES.md) |
+| Uniform high-twist estimate merged · 高扭曲估计合入 | 12-12 15:45:49 | 12-12 23:45:49 | [500370f394](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/500370f394b631bc5cc782432f7cdffc39db63a3) · [#10295](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10295) |
+| Final proof submitted · 完整证明提交 | 12-12 15:58:04 | 12-12 23:58:04 | [Submission][submit] |
+| Verification started · 开始核验 | 12-12 15:58:10 | 12-12 23:58:10 | [started_at][submit] |
+| **Proof accepted · 平台验收** | **12-12 16:01:18** | **12-13 00:01:18** | [finished_at, accepted][submit] · [task][task] |
+| Proof commit · 主仓证明提交 | 12-12 16:02:35 | 12-13 00:02:35 | [95b0311b71][proof] |
+| Upstream PR opened · 主仓 PR 创建 | 12-12 16:02:41 | 12-13 00:02:41 | [#10300 metadata][pr] |
+| **Merged into main · 主仓合入** | **12-12 16:02:45** | **12-13 00:02:45** | [#10300][pr] · [f4c721348a](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/f4c721348ad9eaa771f94ca31ca511989fca50c4) |
+| Source import · 本仓移入依赖 | 12-13 11:14:58 | 12-13 19:14:58 | [e517f2e](https://github.com/Goldbach-Proofs/granville-smooth-intervals/commit/e517f2e842e9abdcdac02a6d8193fd8ef48a6448) |
+| Explicit proof of (4.4) and fixed-window count · 本仓原题与固定窗口推论 | 12-13 11:17:23 | 12-13 19:17:23 | [34e7806](https://github.com/Goldbach-Proofs/granville-smooth-intervals/commit/34e7806aeea47d297b0eea42e28fd0ef308cdfd8) |
+| Integration PR opened · 本仓 PR 创建 | 12-13 11:22:51 | 12-13 19:22:51 | [#1](https://github.com/Goldbach-Proofs/granville-smooth-intervals/pull/1) |
+| Source build finished · 社区模块和 GRH 源码构建完成 | 12-13 12:02:34 | 12-13 20:02:34 | [Build log](verification/build.log.gz) |
+| Pinned checkout built · 固定提交构建通过 | 12-13 12:03:20 | 12-13 20:03:20 | [Final build](verification/final.log.gz) |
+| **Three audits passed · 三组审计完成** | **12-13 12:03:36** | **12-13 20:03:36** | [Run record](verification/run.txt) · [13 checks](REPRODUCTION.md) |
 
-The supplement gives a quantitative consequence. For every fixed $\alpha,c,\varepsilon>0$ it claims
+[submit]: https://www.goldbach.tech/api/v1/submissions/sub_19aceed89643926f3ea7df5d4cc1571b
+[task]: https://www.goldbach.tech/api/v1/tasks/L-goldbach-granville-uniform-logarithmically-shortened-smooth-interval-count
+[proof]: https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/95b0311b711e8101709f32cff09021d58878fe7e
+[pr]: https://api.github.com/repos/CGandGameEngineLearner/goldbach-proofs/pulls/10300
+
+**Priority and scope · 优先权范围**
+
+In the literature and public records reviewed through 13 December 2026, we found no earlier complete Lean proof of the uniform shrinking-window bound below. The search covered the cited literature, arXiv, Zenodo, DataCite and the Goldbach repositories. Git timestamps date revisions. They cannot establish a first public push or exclude an earlier independent proof. The dates above distinguish the paper, the accepted estimate and the standalone corollaries.
+
+截至 2026 年 12 月 13 日，在下列文献、arXiv、Zenodo、DataCite 和项目仓库的检索范围内，我们未找到更早覆盖下述一致缩窗下界的完整 Lean 证明。时间线可核查本项目的公开工作顺序。论文 DOI 对应早期预印本，Git 提交时间也不能单独确定首次公开推送或全球优先权。
+
+## The stronger theorem · 加强定理
+
+Let $\Psi(t,y)$ count positive integers up to $t$ whose prime factors are at most $y$. There is **one** $\delta>0$ such that for every $\alpha,\varepsilon>0$ there are $b>0$ and $X\ge 2$ such that for every real $x\ge X$ and every $(\log x)^{-\delta}\le c\le 1$,
 
 $$
 \Psi(x+c\sqrt{x},x^\alpha)-\Psi(x,x^\alpha)
-\gg_{\alpha,c,\varepsilon} \frac{\sqrt{x}}{(\log x)^{\log 2+\varepsilon}} .
+\ge \frac{b c\sqrt{x}}{(\log x)^{\log 2+\varepsilon}}.
 $$
 
-Logarithms are natural. The threshold may depend on the fixed parameters. The extra divisor estimate used in the supplement is unnecessary for the main theorem.
+同一个 $\delta>0$ 适用于所有 $\alpha,\varepsilon>0$。常数 $b$ 和起点 $X$ 可以依赖这两个参数。窗口系数 $c$ 可以随 $x$ 变化，两端使用相同的光滑性界 $x^\alpha$。
 
-## Reading the proof
+| Result | Lean entry | Deduction |
+|---|---|---|
+| Uniform count · 一致计数 | [Granville.uniform](Granville.lean#L14) | [Upstream theorem](Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount.lean) |
+| Every fixed $c>0$ · 固定窗口 | [Granville.fixedWindow](Granville.lean#L22) | Apply the uniform count at $\min(c,1)$ for large $x$, then enlarge the interval. |
+| Challenge (4.4) · 原题 | [Granville.challenge](Granville.lean#L45) | Set $c=\varepsilon=1$. Positivity gives a witness, with $x<n\le x+\sqrt{x}$ and every prime divisor at most $x^\alpha$. |
+
+[Harman’s Theorem 1](https://doi.org/10.4064/aa-91-3-279-289) covers the exact length for $\alpha>1/(4\sqrt e)$. [Matomäki and Radziwiłł](https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n3-p06-p.pdf) allow all fixed $\alpha>0$ with a length constant depending on $\alpha$. [Younis](https://arxiv.org/abs/2409.05761) gives asymptotics in longer intervals. Here the conclusion is a lower bound, with a uniform logarithmic shortening even for small fixed $\alpha$.
+
+## Reproduce the proof
+
+~~~sh
+lake exe cache get
+lake build
+lake env lean AuditGranville.lean
+lake env lean Audit.lean
+lake env lean AuditVariance.lean
+~~~
+
+[Build and audit records](REPRODUCTION.md) · [Proof map](FORMALIZATION.md) · [Source and PR history](SOURCES.md) · [Credits](ATTRIBUTION.md)
+
+## Manuscripts and method
+
+[Original main paper](paper/granville.pdf) · [Counting supplement](paper/counting.pdf) · [Main TeX](paper/granville.tex) · [Supplement TeX](paper/counting.tex) · [Zenodo v1, Xuan Tang and Hanxiao Zhang](https://doi.org/10.5281/zenodo.25123063)
+
+The two repository manuscripts retain the original lXiaoSel1 byline. The Zenodo record has its own authorship and covers the preprint. The later formalization follows a stronger route and uses a Dirichlet GRH theorem in the [high-twist step](Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay.lean#L24). Checking the Lean conclusions does not certify each argument in the manuscripts or constitute external peer review.
+
 
 Section 4 explains the geometric observation. An empty interval would produce many empty blocks of consecutive integers. Their starting positions obey a common restriction on the fractional part of $x/n$. A periodic weight detects those positions. Its zero frequency is controlled by the short-interval theorem of Matomäki and Radziwiłł.
 
 Sections 2 and 3 handle the nonzero frequencies using opposite multiplicative twists. The functions vary with the scale. Appendix A gives the required fixed-shift correlation argument with this dependence made explicit. It builds on the divisor graph method of OpenAI and the adaptation by Stefan Ringer. The supplement counts distinct products using the short range available to their first factors.
 
-## Lean inputs
+## Earlier six inputs
 
-[Results.lean](Results.lean) defines the proposition `Granville.Challenge` and checks five public inputs. [Variance.lean](Variance.lean) checks a sixth in a separate environment. Two upstream dependency trees contain overlapping declarations, so importing both targets in one file fails. The two targets build independently. The [formalization plan](FORMALIZATION.md) identifies the missing arguments, starting with two finite lemmas in §4.
-
-~~~sh
-lake exe cache get
-lake build
-lake env lean Audit.lean
-lake env lean AuditVariance.lean
-~~~
-
-The project pins Lean 4.36.0 and [Mathlib fc4f59e](https://github.com/leanprover-community/mathlib4/commit/fc4f59e577feb1a4956671bc04ac18aaaf8cd842). See [reproduction details](REPRODUCTION.md) for the scope of these checks.
+[Results.lean](Results.lean) and [Variance.lean](Variance.lean) preserve the earlier inputs in separate environments.
 
 | Input | Public contributor | Recorded model | Proof commit | Verified (UTC) |
 | --- | --- | --- | --- | --- |
@@ -71,7 +117,7 @@ The [full attribution](ATTRIBUTION.md) also lists the supporting modules. All 13
 
 ## Contributions and review status
 
-lXiaoSel1 selected the problem, directed the project and authorized this release. OpenAI models developed the mathematical arguments, searched the literature, wrote the drafts and carried out separate internal reviews. The main draft and the counting argument were checked in separate passes. These checks are fallible. This repository makes no claim of established priority.
+lXiaoSel1 selected the problem, directed the project and authorized this release. OpenAI models developed the mathematical arguments, searched the literature, wrote the drafts and carried out separate internal reviews. The main draft and the counting argument were checked in separate passes. For the later community proofs and model credits, see the [source history](SOURCES.md) and [attribution](ATTRIBUTION.md).
 
 ## Building the papers
 

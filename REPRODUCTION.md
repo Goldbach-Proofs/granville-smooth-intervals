@@ -1,21 +1,47 @@
-# Reproducing the Standalone Lean Checks
+# Linux reproduction of Granville (4.4)
 
-## Scope
+**Passed on 13 December 2026.** The [tested revision](https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/34e7806aeea47d297b0eea42e28fd0ef308cdfd8) is `34e7806aeea47d297b0eea42e28fd0ef308cdfd8`. The checked proof sources and Lake configuration are unchanged in the documentation update. The verification files were added afterwards.
 
-The two Lake targets check six public results in separate Lean environments. The 131 upstream Lean files are unchanged. The local files define a target proposition, import the inputs and inspect their types and axioms. No theorem here proves `Granville.Challenge` or the quantitative supplement.
-
-Use [elan](https://github.com/leanprover/elan) and Git with the version in [lean-toolchain](lean-toolchain). Lean 4.36.0 and the nine dependencies in [lake-manifest.json](lake-manifest.json) are pinned. From a checkout of this repository, run the following commands.
+## Repeat in a fresh directory
 
 ~~~sh
+git clone https://github.com/Goldbach-Proofs/granville-smooth-intervals.git
+cd granville-smooth-intervals
+git checkout --detach 34e7806aeea47d297b0eea42e28fd0ef308cdfd8
+export LEAN_NUM_THREADS=10
+lake env lean --version
 lake exe cache get
 lake build
+lake env lean AuditGranville.lean
 lake env lean Audit.lean
 lake env lean AuditVariance.lean
 ~~~
 
-The first command fetches the Mathlib cache. In a prepared environment with those dependencies already built, it can be omitted. If memory is limited, set the environment variable `LEAN_NUM_THREADS` to 2 before building. Both targets are built by default. For separate builds use `lake build Results` and `lake build Variance`.
+Use a smaller thread count if memory is limited. The first build can take substantial time. The checked revision predates the refreshed checksums. Use the documentation revision for the source checks below.
 
-## Recorded checks on 12 December 2026 (UTC)
+## What ran
+
+The machine was x86_64 Linux. The [run record](verification/run.txt) includes Lean 4.36.0 (611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9), the manifest SHA-256 and the Git revisions of all nine packages, including Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All nine matched the lock file. A prepared package cache replaced the first network bootstrap. Project-level builds used the following two stages on the same host. All times are UTC on 13 December 2026.
+
+| Stage | Time | Result | Evidence |
+|---|---|---|---|
+| Source build from [e517f2e](https://github.com/Goldbach-Proofs/granville-smooth-intervals/commit/e517f2e842e9abdcdac02a6d8193fd8ef48a6448) | 11:15:29–12:02:34 | exit 0, 20,450 Lake jobs | [Full output, gzip](verification/build.log.gz) |
+| Independent checkout of 34e7806, incremental `lake build` | 12:03:01–12:03:20 | exit 0, 20,452 Lake jobs | [Full output, gzip](verification/final.log.gz) |
+| Three Lean audit commands | finished by 12:03:36 | all exit 0 | [Run record](verification/run.txt) |
+
+Stage one unpacked a Git archive into an isolated directory without any project build products. It compiled 293 community modules, 803 GRH modules and three root modules from source. Its Granville entry checked the already proved upstream estimate. Stage two used a clean Git checkout from a bundle. It copied the first stage's package cache and build products, then Lake compiled Challenge, Results and Granville, including the new deductions. The worktree was clean before and after. Lake job counts include dependency work. They do not count new theorems. Both logs include upstream warnings, including module-system and linter diagnostics.
+
+## Axioms
+
+| Audit | Checked declarations | Output |
+|---|---:|---|
+| [AuditGranville.lean](AuditGranville.lean) | 7 | [Statement, types and axioms](verification/AuditGranville.txt) |
+| [Audit.lean](Audit.lean) | 5 | [Five earlier inputs](verification/Audit.txt) |
+| [AuditVariance.lean](AuditVariance.lean) | 1 | [Variance input](verification/AuditVariance.txt) |
+
+Every printed list was exactly `[propext, Classical.choice, Quot.sound]`. No `sorryAx` or additional axiom occurred. The seven main checks cover the challenge, both counts, the upstream count and high-twist estimate, `LFunction_eq_zero_re` and `New.grh`. The output explicitly prints the real-interval proposition. This run checked Lean compilation and transitive axioms. It did not perform a second-kernel replay, a clean download of Mathlib, or peer review of the manuscript.
+
+## Earlier six-input release, 12 December 2026 (UTC)
 
 We reused the pinned dependency packages and compiled the imported project sources in a separate local Lake build directory on Windows. The first pair of imports built in about 17 minutes 40 seconds and the remaining four in about 13 minutes, with the builds overlapping. After assembling the two final targets, an incremental `lake build` succeeded in 33.5 seconds. Lake emitted warnings from upstream modules, including module-system and linter warnings. This was a local build with an existing dependency cache. A network bootstrap on another machine and independent kernel replay were not tested.
 
