@@ -16,6 +16,31 @@
 
 **[Linux reproduction passed · Linux 复现报告](https://github.com/Goldbach-Proofs/granville-smooth-intervals/discussions/2)** — [34e7806](https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/34e7806aeea47d297b0eea42e28fd0ef308cdfd8) · [Build record](verification/run.txt) · [Main audit](verification/AuditGranville.txt). All 13 audited declarations use only `propext`, `Classical.choice` and `Quot.sound`. 三项主结论及其关键输入均通过公理检查，未检出 `sorryAx`。
 
+## 我们比前人推进了什么？ · What changed?
+
+**原题要求三个条件同时成立。** 对任意固定的 $\alpha>0$ 和每个充分大的实数 $x$，区间长度恰为 $\sqrt{x}$ 时就要保证存在光滑数。我们的证明满足这三个条件，还允许区间长度与 $\sqrt{x}$ 的比值趋于零。
+
+| 工作 · Result | 光滑性指数 · Smoothness exponent | 区间长度 · Window length | 保证 · Guarantee |
+|---|---|---|---|
+| [Harman (1999), Thm. 1](https://doi.org/10.4064/aa-91-3-279-289) | $\alpha>1/(4\sqrt e)$ | $\sqrt{x}$ | 在这一指数范围内覆盖原题 · Exact length in this range |
+| [Matomäki–Radziwiłł (2016), Cor. 1](https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n3-p06-p.pdf#page=2) | 任意固定 $\alpha>0$ | $C(\alpha)\sqrt{x}$ | 至少 $\sqrt{x}/(\log x)^4$ 个 · Count lower bound |
+| [Granville (4.4)](https://dms.umontreal.ca/~andrew/PDF/msrire.pdf#page=29) | 任意固定 $\alpha>0$ | $\sqrt{x}$ | 至少一个 · Existence |
+| **[本项目 · This proof](Granville.lean#L14)** | 任意固定 $\alpha>0$ | $c\sqrt{x}$，$(\log x)^{-\delta}\le c\le 1$ | 至少 $bc\sqrt{x}/(\log x)^{\log 2+\varepsilon}$ 个 · Uniform lower bound |
+
+表中 $b>0$ 和 $x$ 的起点可以依赖 $\alpha,\varepsilon$，对允许范围内的全部 $c$ 一致有效。
+
+**区间更短。** 2016 年的推论允许长度系数依赖 $\alpha$，没有保证系数可取 $1$。我们取 $c=1$ 就得到原题，取 $c=(\log x)^{-\delta}$ 则得到长度 $o(\sqrt{x})$ 的窗口。同一个 $\delta>0$ 对所有固定 $\alpha>0$ 有效。这是对数幂尺度的改进，尚未达到对所有这类 $\alpha$ 都能把长度降至 $x^{1/2-\eta}$ 的结论。
+
+**计数下界更大。** 在长度 $\sqrt{x}$ 上，我们把分母中的对数指数降到 $\log 2+\varepsilon$，其中 $\log 2\approx0.6931$，$\varepsilon>0$ 可以任意小。Matomäki 和 Radziwiłł 在推论 1 中给出的指数是 $4$，并在紧接着的讨论中指出可进一步降到 $\log 4\approx1.3863$。比较时需注意两项结果的窗口长度不同。
+
+**Scope of the improvement.** For every fixed $\alpha>0$ and every sufficiently large $x$, we obtain the exact coefficient one required by Granville and a further logarithmic shortening uniform in $\alpha$. At length $\sqrt{x}$ the logarithmic loss in our count is $\log 2+\varepsilon$. The 2016 corollary gives exponent $4$ on a window of length $C(\alpha)\sqrt{x}$ and discusses a refinement to $\log 4$. [Jain, Theorem 1.2](https://arxiv.org/pdf/2502.10530#page=2) treats smaller smoothness cutoffs in longer windows. [Younis](https://arxiv.org/abs/2409.05761) proves an asymptotic formula in longer intervals. Our estimate gives a lower bound.
+
+### 首次性与检索范围 · Priority
+
+截至 2026 年 12 月 13 日，我们核查了所引文献、arXiv、Zenodo、DataCite 和 GitHub 公开记录。在这个范围内，**我们未找到更早对 Granville 原题全范围的完整 Lean 证明，也未找到更早给出上述一致缩窗计数下界的工作**。原题的纸面证明、加强定理与 Lean 形式化是三项不同的优先权问题。下表记录本项目的公开进展，无法单凭时间戳断定全球首创。
+
+In the sources searched through 13 December 2026, we found no earlier complete Lean proof of (4.4) in its full range and no earlier result giving the uniform shrinking-window count above. The timeline documents this project's work. Priority for a paper proof of the original conjecture remains a separate question.
+
 ## When the proof entered the record · 成果时间线
 
 **The first complete uniform count we located in the Goldbach mainline was accepted at 00:01:18 Beijing time on 13 December 2026.** [@gfhdhytghd](https://github.com/gfhdhytghd) submitted the 40-file proof using GPT-6.3-Astra and Codex. [PR #10300](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10300) merged it at 00:02:45. The explicit deduction of (4.4) in this repository came later.
@@ -52,12 +77,6 @@ All dates below are in 2026. Git times are committer times. GitHub PR times, des
 [proof]: https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/95b0311b711e8101709f32cff09021d58878fe7e
 [pr]: https://api.github.com/repos/CGandGameEngineLearner/goldbach-proofs/pulls/10300
 
-**Priority and scope · 优先权范围**
-
-In the literature and public records reviewed through 13 December 2026, we found no earlier complete Lean proof of the uniform shrinking-window bound below. The search covered the cited literature, arXiv, Zenodo, DataCite and the Goldbach repositories. Git timestamps date revisions. They cannot establish a first public push or exclude an earlier independent proof. The dates above distinguish the paper, the accepted estimate and the standalone corollaries.
-
-截至 2026 年 12 月 13 日，在下列文献、arXiv、Zenodo、DataCite 和项目仓库的检索范围内，我们未找到更早覆盖下述一致缩窗下界的完整 Lean 证明。时间线可核查本项目的公开工作顺序。论文 DOI 对应早期预印本，Git 提交时间也不能单独确定首次公开推送或全球优先权。
-
 ## The stronger theorem · 加强定理
 
 Let $\Psi(t,y)$ count positive integers up to $t$ whose prime factors are at most $y$. There is **one** $\delta>0$ such that for every $\alpha,\varepsilon>0$ there are $b>0$ and $X\ge 2$ such that for every real $x\ge X$ and every $(\log x)^{-\delta}\le c\le 1$,
@@ -75,7 +94,6 @@ $$
 | Every fixed $c>0$ · 固定窗口 | [Granville.fixedWindow](Granville.lean#L22) | Apply the uniform count at $\min(c,1)$ for large $x$, then enlarge the interval. |
 | Challenge (4.4) · 原题 | [Granville.challenge](Granville.lean#L45) | Set $c=\varepsilon=1$. Positivity gives a witness, with $x<n\le x+\sqrt{x}$ and every prime divisor at most $x^\alpha$. |
 
-[Harman’s Theorem 1](https://doi.org/10.4064/aa-91-3-279-289) covers the exact length for $\alpha>1/(4\sqrt e)$. [Matomäki and Radziwiłł](https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n3-p06-p.pdf) allow all fixed $\alpha>0$ with a length constant depending on $\alpha$. [Younis](https://arxiv.org/abs/2409.05761) gives asymptotics in longer intervals. Here the conclusion is a lower bound, with a uniform logarithmic shortening even for small fixed $\alpha$.
 
 ## Reproduce the proof
 
