@@ -6,13 +6,19 @@
 
 **答案是肯定的。** 我们还证明，存在一个与 $\alpha$ 无关的常数 $\delta>0$，即使把区间长度从 $\sqrt{x}$ 缩短到 $\sqrt{x}/(\log x)^\delta$，结论仍然成立，并且可以给出区间内光滑数的[数量下界](Granville.lean#L14)。
 
+**Zenodo 归档 · Cite this work**
+
+- [Lean 4 证明与复现日志 · Software DOI 10.5281/zenodo.25154772](https://doi.org/10.5281/zenodo.25154772) 对应 [`ece934792f`](https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/ece934792f82b9eacb1cd0cfe259cd70e94408c8)。复现或引用此版本时请使用该 DOI。
+- [软件全部版本 · All versions DOI 10.5281/zenodo.25154771](https://doi.org/10.5281/zenodo.25154771)
+- [论文预印本 · Preprint DOI 10.5281/zenodo.25123063](https://doi.org/10.5281/zenodo.25123063) — Xuan Tang and Hanxiao Zhang
+
 ## A Lean 4 proof of Granville's conjecture on smooth numbers in short intervals
 
 **We proved [Granville's Challenge Problem 2000, equation (4.4)](https://dms.umontreal.ca/~andrew/PDF/msrire.pdf#page=29) in Lean 4.** For every fixed $\alpha>0$ and all sufficiently large real $x$, the interval $(x,x+\sqrt{x}]$ contains a positive integer whose prime factors are all at most $x^\alpha$. We also prove a quantitative lower bound that holds even for intervals of length $\sqrt{x}/(\log x)^\delta$, with one $\delta>0$ valid for every $\alpha$.
 
 [原题证明](Granville.lean#L45)使用仓库收录的 [Dirichlet GRH 形式化证明](Migrated/lsernau/grh-lean/grh_show_term/src/Main.lean)，最终定理无需另加 GRH 假设。The proof uses the included Lean proof of Dirichlet GRH. The final theorem has no GRH premise.
 
-[Statement](Challenge.lean) · [Lean proof](Granville.lean) · [Axiom checks](AuditGranville.lean) · [Reproduction](REPRODUCTION.md) · [48 source commits](SOURCES.md) · [Paper DOI](https://doi.org/10.5281/zenodo.25123063)
+[Statement](Challenge.lean) · [Lean proof](Granville.lean) · [Axiom checks](AuditGranville.lean) · [Reproduction](REPRODUCTION.md) · [48 source commits](SOURCES.md)
 
 **[Linux reproduction passed · Linux 复现报告](https://github.com/Goldbach-Proofs/granville-smooth-intervals/discussions/2)** — [34e7806](https://github.com/Goldbach-Proofs/granville-smooth-intervals/tree/34e7806aeea47d297b0eea42e28fd0ef308cdfd8) · [Build record](verification/run.txt) · [Main audit](verification/AuditGranville.txt). All 13 audited declarations use only `propext`, `Classical.choice` and `Quot.sound`. 三项主结论及其关键输入均通过公理检查，未检出 `sorryAx`。
 
@@ -71,6 +77,7 @@ All dates below are in 2026. Git times are committer times. GitHub PR times, des
 | **Three audits passed · 三组审计完成** | **12-13 12:03:36** | **12-13 20:03:36** | [Run record](verification/run.txt) · [13 checks](REPRODUCTION.md) |
 | Integration merged · 本仓主分支合入 | 12-13 12:04:57 | 12-13 20:04:57 | [PR #1](https://github.com/Goldbach-Proofs/granville-smooth-intervals/pull/1) · [ed9ba09](https://github.com/Goldbach-Proofs/granville-smooth-intervals/commit/ed9ba090c70760abe8fc783ae7e1e47f7c10ef83) |
 | Reproduction report published · 复现报告发布 | 12-13 12:05:31 | 12-13 20:05:31 | [Discussion #2](https://github.com/Goldbach-Proofs/granville-smooth-intervals/discussions/2) |
+| Software DOI registered · 形式化证明软件 DOI 注册 | 12-13 13:51:51 | 12-13 21:51:51 | [DataCite](https://api.datacite.org/dois/10.5281/zenodo.25154772) · [Zenodo software](https://zenodo.org/records/25154772) |
 
 [submit]: https://www.goldbach.tech/api/v1/submissions/sub_19aceed89643926f3ea7df5d4cc1571b
 [task]: https://www.goldbach.tech/api/v1/tasks/L-goldbach-granville-uniform-logarithmically-shortened-smooth-interval-count
