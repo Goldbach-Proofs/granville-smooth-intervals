@@ -1,5 +1,9 @@
 # Granville 短区间光滑数猜想的 Lean 4 证明
 
+**首次性候选**　[主仓缩窗计数证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/f4c721348ad9eaa771f94ca31ca511989fca50c4)于北京时间 2026-12-13 00:01:18 通过验收，00:02:45 合入。按下文截至 12 月 13 日的检索，未见更早的原题全范围完整 Lean 证明或同样的一致缩窗计数下界。原题的纸面首证另计。
+
+**数学影响力自评 · 四大刊级潜力**　原题要求对任意固定的正指数，在每个充分靠后的平方根长度区间内找到光滑数。加强版还把区间按对数因子缩短，并给出一致的数量下界。 此分档仅供选题参考，不代表获奖、录用或同行评议结论。
+
 **我们用 Lean 4 证明了 Andrew Granville 提出的短区间光滑数猜想**，即他在综述中列为 [Challenge Problem 2000 的问题（第 295 页，公式 4.4）](https://dms.umontreal.ca/~andrew/PDF/msrire.pdf#page=29)。
 
 **原题问的是**，无论把正数 $\alpha$ 固定得多小，当 $x$ 足够大时，每个区间 $(x,x+\sqrt{x}]$ 里是否都能找到一个正整数，使它的所有素因子都不超过 $x^\alpha$？这样的整数称为 $x^\alpha$-光滑数。
