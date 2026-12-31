@@ -65,3 +65,14 @@ A test importing `Conjectures.Erdos.P1201` followed by `Conjectures.Goldbach.DeB
 ## Source checks
 
 [provenance.json](provenance.json) records paths relative to this repository. Prefix upstream paths with `lean/` at the stated revision. File hashes use SHA-256 and Git blob IDs use the original bytes. [SHA256SUMS](SHA256SUMS) covers all tracked files except itself. On a system with GNU coreutils, use `sha256sum -c SHA256SUMS` on a checkout with LF line endings. The manuscript PDFs are supplied for reading. Recompiling XeLaTeX can change the PDF metadata.
+
+After an edit, including a README change, run this read-only check from the repository root in Bash with GNU tools. It recomputes the manifest from tracked paths in Git order, so it also detects missing or extra entries. It ignores untracked files, including local `.lake/` artifacts.
+
+~~~bash
+set -o pipefail
+git ls-files -z -- ':(top,exclude,literal)SHA256SUMS' |
+  xargs -0 -r sha256sum --text -- |
+  diff -u SHA256SUMS -
+~~~
+
+Review the diff, update only the intended entries in `SHA256SUMS`, then rerun the check. Success produces no output and exits with status zero.

@@ -142,7 +142,7 @@ Sections 2 and 3 handle the nonzero frequencies using opposite multiplicative tw
 | [Forest coding](Conjectures/Erdos/EpsOai007ForestCoding.lean) | [@dts0](https://github.com/dts0) | unknown | [ec77d17d5](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/ec77d17d5bd6fdabff1b80d2f58fd408fca5226e) | [2026-12-11 04:27:19](https://www.goldbach.tech/api/v1/tasks/L-erdos-eps-oai007-forest-coding) |
 | [Complex short-interval variance](Conjectures/Erdos/EpsMrtL2ShortVariance.lean) | [@yuukiyuri-code](https://github.com/yuukiyuri-code) | gpt-6.2-sol | [bf136d7a5](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/bf136d7a5dd7e33797934525c089b667d05cb732) | [2026-12-11 07:08:58](https://www.goldbach.tech/api/v1/tasks/L-erdos-eps-mrt-l2-short-variance) |
 
-The [full attribution](ATTRIBUTION.md) also lists the supporting modules. All 131 files under `Conjectures/` come from [Goldbach](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/41019da18050744907afa9f3b9208c1a9034934e/lean/Conjectures) with their original notices. The [Apache-2.0 license](LICENSE) covers Lean code. The manuscripts are separate.
+The [six earlier inputs](provenance.json) use 131 modules from [Goldbach](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/41019da18050744907afa9f3b9208c1a9034934e/lean/Conjectures). The [uniform count](SOURCES.md) uses 221 community modules, 59 of which also appear in the earlier set. Together they account for all 293 distinct modules under `Conjectures/`. The files retain their original notices. See the [full attribution](ATTRIBUTION.md) and [Apache-2.0 license](LICENSE) for the Lean code. The manuscripts are separate.
 
 ## Sources and credits
 
